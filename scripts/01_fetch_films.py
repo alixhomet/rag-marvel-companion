@@ -29,6 +29,17 @@ ORDER BY ?sortie
 A_EXCLURE = {"Q113471777"}                      # No Way Home "More Fun Stuff" : version longue, doublon
 CORRECTIONS_DATE = {"Q22665878": "2017-10-25"}  # Ragnarok : Wikidata a une date "2017" seule -> 2017-01-01 alors qu'il est paru en octobre
 
+# Films du MCU absents de la requête (P1434 non renseigné sur Wikidata)
+FILMS_AJOUTES = [
+    {
+        "titre": "Spider-Man: Brand New Day",
+        "qid": "Q113244935",
+        "duree_min": 145,
+        "date_sortie": "2026-07-31",
+        "wikipedia": "Spider-Man: Brand New Day",
+    },
+]
+
 
 def date_du_film(film):
     """Sert à trier les films par date de sortie."""
@@ -70,7 +81,8 @@ for film in films:
         }
     )
 
-# Re-tri après les corrections de date (Ragnarok était mal placé)
+# Ajout des films manquants, puis tri par date (après les corrections)
+films_propres.extend(FILMS_AJOUTES)
 films_propres.sort(key=date_du_film)
 
 

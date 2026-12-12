@@ -17,7 +17,7 @@ SECTIONS_STOP = {"References", "See also", "External links", "Notes", "Further r
 
 def appeler_api(params):
     """Appelle l'API Wikipédia, avec 5 essais si la connexion coupe."""
-    for essai in range(1, 6):
+    for essai in range(1, 9):
         try:
             response = requests.get(
                 API_WIKIPEDIA,
@@ -31,7 +31,7 @@ def appeler_api(params):
             attente = 5 * essai
             print(f"   connexion ratée (essai {essai}/5) : nouvel essai dans {attente} s")
             time.sleep(attente)
-    raise RuntimeError("L'API Wikipédia ne répond pas après 5 essais")
+    raise RuntimeError("L'API Wikipédia ne répond pas après 8 essais")
 
 
 def trouver_revid(titre):
