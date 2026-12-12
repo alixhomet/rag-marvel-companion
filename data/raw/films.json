@@ -102,13 +102,6 @@
       "wikipedia": "Doctor Strange (2016 film)"
     },
     {
-      "titre": "Thor: Ragnarok",
-      "qid": "Q22665878",
-      "duree_min": 130,
-      "date_sortie": "2017-10-25",
-      "wikipedia": "Thor: Ragnarok"
-    },
-    {
       "titre": "Guardians of the Galaxy Vol. 2",
       "qid": "Q20001199",
       "duree_min": 136,
@@ -121,6 +114,13 @@
       "duree_min": 133,
       "date_sortie": "2017-07-07",
       "wikipedia": "Spider-Man: Homecoming"
+    },
+    {
+      "titre": "Thor: Ragnarok",
+      "qid": "Q22665878",
+      "duree_min": 130,
+      "date_sortie": "2017-10-25",
+      "wikipedia": "Thor: Ragnarok"
     },
     {
       "titre": "Black Panther",
