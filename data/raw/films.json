@@ -1,0 +1,235 @@
+{
+  "source": "Wikidata (https://www.wikidata.org)",
+  "licence": "CC0",
+  "recupere_le": "2026-12-12",
+  "films": [
+    {
+      "titre": "Iron Man",
+      "qid": "Q192724",
+      "duree_min": 126,
+      "date_sortie": "2008-04-30"
+    },
+    {
+      "titre": "The Incredible Hulk",
+      "qid": "Q466611",
+      "duree_min": 112,
+      "date_sortie": "2008-06-13"
+    },
+    {
+      "titre": "Iron Man 2",
+      "qid": "Q205028",
+      "duree_min": 124,
+      "date_sortie": "2010-04-29"
+    },
+    {
+      "titre": "Thor",
+      "qid": "Q217020",
+      "duree_min": 114,
+      "date_sortie": "2011-04-27"
+    },
+    {
+      "titre": "Captain America: The First Avenger",
+      "qid": "Q275120",
+      "duree_min": 124,
+      "date_sortie": "2011-07-22"
+    },
+    {
+      "titre": "The Avengers",
+      "qid": "Q182218",
+      "duree_min": 142,
+      "date_sortie": "2012-04-25"
+    },
+    {
+      "titre": "Iron Man 3",
+      "qid": "Q209538",
+      "duree_min": 130,
+      "date_sortie": "2013-04-24"
+    },
+    {
+      "titre": "Thor: The Dark World",
+      "qid": "Q1201853",
+      "duree_min": 112,
+      "date_sortie": "2013-10-31"
+    },
+    {
+      "titre": "Captain America: The Winter Soldier",
+      "qid": "Q1765358",
+      "duree_min": 136,
+      "date_sortie": "2014-03-26"
+    },
+    {
+      "titre": "Guardians of the Galaxy",
+      "qid": "Q5887360",
+      "duree_min": 121,
+      "date_sortie": "2014-07-31"
+    },
+    {
+      "titre": "Avengers: Age of Ultron",
+      "qid": "Q14171368",
+      "duree_min": 141,
+      "date_sortie": "2015-04-22"
+    },
+    {
+      "titre": "Ant-Man",
+      "qid": "Q5901134",
+      "duree_min": 117,
+      "date_sortie": "2015-07-17"
+    },
+    {
+      "titre": "Captain America: Civil War",
+      "qid": "Q18407657",
+      "duree_min": 147,
+      "date_sortie": "2016-04-27"
+    },
+    {
+      "titre": "Doctor Strange",
+      "qid": "Q18406872",
+      "duree_min": 115,
+      "date_sortie": "2016-10-20"
+    },
+    {
+      "titre": "Thor: Ragnarok",
+      "qid": "Q22665878",
+      "duree_min": 130,
+      "date_sortie": "2017-10-25"
+    },
+    {
+      "titre": "Guardians of the Galaxy Vol. 2",
+      "qid": "Q20001199",
+      "duree_min": 136,
+      "date_sortie": "2017-05-05"
+    },
+    {
+      "titre": "Spider-Man: Homecoming",
+      "qid": "Q23010088",
+      "duree_min": 133,
+      "date_sortie": "2017-07-07"
+    },
+    {
+      "titre": "Black Panther",
+      "qid": "Q23780734",
+      "duree_min": 134,
+      "date_sortie": "2018-02-14"
+    },
+    {
+      "titre": "Avengers: Infinity War",
+      "qid": "Q23780914",
+      "duree_min": 149,
+      "date_sortie": "2018-04-25"
+    },
+    {
+      "titre": "Ant-Man and the Wasp",
+      "qid": "Q22957393",
+      "duree_min": 118,
+      "date_sortie": "2018-07-04"
+    },
+    {
+      "titre": "Captain Marvel",
+      "qid": "Q23781129",
+      "duree_min": 123,
+      "date_sortie": "2019-03-06"
+    },
+    {
+      "titre": "Avengers: Endgame",
+      "qid": "Q23781155",
+      "duree_min": 181,
+      "date_sortie": "2019-04-22"
+    },
+    {
+      "titre": "Spider-Man: Far From Home",
+      "qid": "Q27985819",
+      "duree_min": 129,
+      "date_sortie": "2019-06-28"
+    },
+    {
+      "titre": "Black Widow",
+      "qid": "Q23894626",
+      "duree_min": 133,
+      "date_sortie": "2021-07-07"
+    },
+    {
+      "titre": "Shang-Chi and the Legend of the Ten Rings",
+      "qid": "Q65768589",
+      "duree_min": 132,
+      "date_sortie": "2021-09-01"
+    },
+    {
+      "titre": "Eternals",
+      "qid": "Q23894629",
+      "duree_min": 156,
+      "date_sortie": "2021-11-03"
+    },
+    {
+      "titre": "Spider-Man: No Way Home",
+      "qid": "Q68934496",
+      "duree_min": 148,
+      "date_sortie": "2021-12-15"
+    },
+    {
+      "titre": "Doctor Strange in the Multiverse of Madness",
+      "qid": "Q64211112",
+      "duree_min": 126,
+      "date_sortie": "2022-05-04"
+    },
+    {
+      "titre": "Thor: Love and Thunder",
+      "qid": "Q65768604",
+      "duree_min": 119,
+      "date_sortie": "2022-07-08"
+    },
+    {
+      "titre": "Black Panther: Wakanda Forever",
+      "qid": "Q54860489",
+      "duree_min": 161,
+      "date_sortie": "2022-11-09"
+    },
+    {
+      "titre": "Ant-Man and the Wasp: Quantumania",
+      "qid": "Q105359456",
+      "duree_min": 124,
+      "date_sortie": "2023-02-15"
+    },
+    {
+      "titre": "Guardians of the Galaxy Vol. 3",
+      "qid": "Q29226331",
+      "duree_min": 150,
+      "date_sortie": "2023-04-22"
+    },
+    {
+      "titre": "The Marvels",
+      "qid": "Q89474225",
+      "duree_min": 105,
+      "date_sortie": "2023-11-08"
+    },
+    {
+      "titre": "Deadpool & Wolverine",
+      "qid": "Q102180106",
+      "duree_min": 127,
+      "date_sortie": "2024-07-24"
+    },
+    {
+      "titre": "Captain America: Brave New World",
+      "qid": "Q112322116",
+      "duree_min": 118,
+      "date_sortie": "2025-02-12"
+    },
+    {
+      "titre": "Thunderbolts*",
+      "qid": "Q112322474",
+      "duree_min": 126,
+      "date_sortie": "2025-05-01"
+    },
+    {
+      "titre": "The Fantastic Four: First Steps",
+      "qid": "Q105105219",
+      "duree_min": 114,
+      "date_sortie": "2025-07-24"
+    },
+    {
+      "titre": "Avengers: Doomsday",
+      "qid": "Q113244839",
+      "duree_min": null,
+      "date_sortie": "2026-12-14"
+    }
+  ]
+}
