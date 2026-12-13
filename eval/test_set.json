@@ -1,6 +1,6 @@
 {
-  "version": "1.0-candidat",
-  "statut": "A RELIRE ET FIGER AVANT PREMIERE EVALUATION",
+  "version": "1.0",
+  "statut": "FIGE AVANT EVALUATION",
   "date_preparation": "2026-12-13",
   "corpus": {
     "docs": "data/raw/docs.json",

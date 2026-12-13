@@ -20,7 +20,8 @@ def repondre(messages):
         model=MODEL,
         messages=messages,
         temperature=0,
-        max_completion_tokens=1024
+        reasoning_effort="low",
+        max_completion_tokens=2048
     )
 
     latence = time.perf_counter() - debut
@@ -28,5 +29,6 @@ def repondre(messages):
     return {
         "reponse": response.choices[0].message.content,
         "tokens": response.usage.total_tokens,
-        "latence": round(latence, 3)
+        "latence": round(latence, 3),
+        "finish_reason": response.choices[0].finish_reason
     }
