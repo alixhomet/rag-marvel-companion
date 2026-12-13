@@ -1,0 +1,621 @@
+{
+  "version": "1.0-candidat",
+  "statut": "A RELIRE ET FIGER AVANT PREMIERE EVALUATION",
+  "date_preparation": "2026-12-13",
+  "corpus": {
+    "docs": "data/raw/docs.json",
+    "docs_date_gel": "2026-12-01",
+    "films": "data/raw/films.json",
+    "films_recuperes_le": "2026-12-12"
+  },
+  "consigne": "Ne pas modifier les 40 cas après le premier essai. Si des modifications sont nécessaires, archiver la version et les documenter.",
+  "cas": [
+    {
+      "id": "doc_01",
+      "type": "doc",
+      "question": "Qui implante un électroaimant dans la poitrine de Tony Stark dans Iron Man (2008) ?",
+      "reponse_attendue": "Yinsen",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Iron Man (2008 film)",
+          "section": "Plot",
+          "ancre": "Yinsen, a fellow captive and doctor, implants an electromagnet"
+        }
+      ]
+    },
+    {
+      "id": "doc_02",
+      "type": "doc",
+      "question": "Quel groupe retient Tony Stark prisonnier dans une grotte dans Iron Man (2008) ?",
+      "reponse_attendue": "Les Ten Rings",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Iron Man (2008 film)",
+          "section": "Plot",
+          "ancre": "imprisoned in a cave by the Ten Rings"
+        }
+      ]
+    },
+    {
+      "id": "doc_03",
+      "type": "doc",
+      "question": "Quel personnage vole le Tesseract dans The Avengers (2012) ?",
+      "reponse_attendue": "Loki",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "The Avengers (2012 film)",
+          "section": "Plot",
+          "ancre": "Loki steals the Tesseract"
+        }
+      ]
+    },
+    {
+      "id": "doc_04",
+      "type": "doc",
+      "question": "Qui réactive l’initiative Avengers dans The Avengers (2012) ?",
+      "reponse_attendue": "Nick Fury",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "The Avengers (2012 film)",
+          "section": "Plot",
+          "ancre": "Fury reactivates the \"Avengers Initiative\""
+        }
+      ]
+    },
+    {
+      "id": "doc_05",
+      "type": "doc",
+      "question": "Qui dirige les Ravageurs qui enlèvent le jeune Peter Quill dans Guardians of the Galaxy (2014) ?",
+      "reponse_attendue": "Yondu Udonta",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Guardians of the Galaxy (film)",
+          "section": "Plot",
+          "ancre": "led by Yondu Udonta"
+        }
+      ]
+    },
+    {
+      "id": "doc_06",
+      "type": "doc",
+      "question": "Quel compagnon de Rocket est un humanoïde ressemblant à un arbre dans Guardians of the Galaxy (2014) ?",
+      "reponse_attendue": "Groot",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Guardians of the Galaxy (film)",
+          "section": "Plot",
+          "ancre": "tree-like humanoid Groot"
+        }
+      ]
+    },
+    {
+      "id": "doc_07",
+      "type": "doc",
+      "question": "Quel métal se trouve dans la météorite à l’origine de l’histoire du Wakanda dans Black Panther (2018) ?",
+      "reponse_attendue": "Le vibranium",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Black Panther (film)",
+          "section": "Plot",
+          "ancre": "meteorite containing the metal vibranium"
+        }
+      ]
+    },
+    {
+      "id": "doc_08",
+      "type": "doc",
+      "question": "Quel chef de tribu défie T’Challa lors de sa cérémonie de couronnement dans Black Panther (2018) ?",
+      "reponse_attendue": "M’Baku",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Black Panther (film)",
+          "section": "Plot",
+          "ancre": "M'Baku challenges T'Challa for the crown"
+        }
+      ]
+    },
+    {
+      "id": "doc_09",
+      "type": "doc",
+      "question": "Qui tue Loki au début d’Avengers: Infinity War (2018) ?",
+      "reponse_attendue": "Thanos",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Avengers: Infinity War",
+          "section": "Plot",
+          "ancre": "kills Loki"
+        }
+      ]
+    },
+    {
+      "id": "doc_10",
+      "type": "doc",
+      "question": "De quel objet Thanos extrait-il la Pierre de l’Espace dans Avengers: Infinity War (2018) ?",
+      "reponse_attendue": "Du Tesseract",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Avengers: Infinity War",
+          "section": "Plot",
+          "ancre": "extracts the Space Stone from the Tesseract"
+        }
+      ]
+    },
+    {
+      "id": "doc_11",
+      "type": "doc",
+      "question": "Qui décapite Thanos lors de la première confrontation dans Avengers: Endgame (2019) ?",
+      "reponse_attendue": "Thor",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Avengers: Endgame",
+          "section": "Plot",
+          "ancre": "Thor decapitates Thanos"
+        }
+      ]
+    },
+    {
+      "id": "doc_12",
+      "type": "doc",
+      "question": "De quel royaume Scott Lang s’échappe-t-il dans Avengers: Endgame (2019) ?",
+      "reponse_attendue": "Du Royaume quantique (Quantum Realm)",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Avengers: Endgame",
+          "section": "Plot",
+          "ancre": "Scott Lang escapes from the Quantum Realm"
+        }
+      ]
+    },
+    {
+      "id": "doc_13",
+      "type": "doc",
+      "question": "Quel avocat fait abandonner les accusations contre Peter Parker dans Spider-Man: No Way Home (2021) ?",
+      "reponse_attendue": "Matt Murdock",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Spider-Man: No Way Home",
+          "section": "Plot",
+          "ancre": "Lawyer Matt Murdock gets Peter's charges dropped"
+        }
+      ]
+    },
+    {
+      "id": "doc_14",
+      "type": "doc",
+      "question": "Quel sorcier commence à lancer un sort pour faire oublier l’identité de Spider-Man dans No Way Home ?",
+      "reponse_attendue": "Stephen Strange (Doctor Strange)",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Spider-Man: No Way Home",
+          "section": "Plot",
+          "ancre": "Strange begins to cast a spell that would make everyone forget Peter is Spider-Man"
+        }
+      ]
+    },
+    {
+      "id": "doc_15",
+      "type": "doc",
+      "question": "Quel démon de feu retient Thor prisonnier au début de Thor: Ragnarok (2017) ?",
+      "reponse_attendue": "Surtur",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Thor: Ragnarok",
+          "section": "Plot",
+          "ancre": "fire demon Surtur"
+        }
+      ]
+    },
+    {
+      "id": "doc_16",
+      "type": "doc",
+      "question": "Quel enfant aîné d’Odin est libéré à la mort de celui-ci dans Thor: Ragnarok (2017) ?",
+      "reponse_attendue": "Hela",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Thor: Ragnarok",
+          "section": "Plot",
+          "ancre": "his firstborn child, Hela"
+        }
+      ]
+    },
+    {
+      "id": "doc_17",
+      "type": "doc",
+      "question": "Quelle scientifique et sœur de T’Challa cherche à recréer l’herbe-cœur dans Wakanda Forever (2022) ?",
+      "reponse_attendue": "Shuri",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Black Panther: Wakanda Forever",
+          "section": "Plot",
+          "ancre": "his sister Shuri believes"
+        }
+      ]
+    },
+    {
+      "id": "doc_18",
+      "type": "doc",
+      "question": "Qui dirige le groupe de personnes capables de respirer sous l’eau qui attaque une expédition dans Wakanda Forever (2022) ?",
+      "reponse_attendue": "Namor",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Black Panther: Wakanda Forever",
+          "section": "Plot",
+          "ancre": "led by Namor"
+        }
+      ]
+    },
+    {
+      "id": "doc_19",
+      "type": "doc",
+      "question": "Quelle partie du corps Stephen Strange blesse-t-il gravement dans un accident dans Doctor Strange (2016) ?",
+      "reponse_attendue": "Ses mains",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Doctor Strange (2016 film)",
+          "section": "Plot",
+          "ancre": "severely injures his hands in a car crash"
+        }
+      ]
+    },
+    {
+      "id": "doc_20",
+      "type": "doc",
+      "question": "Quel personnage enseigne les arts mystiques à Stephen Strange dans Doctor Strange (2016) ?",
+      "reponse_attendue": "L’Ancien (The Ancient One)",
+      "sources": [
+        {
+          "fichier": "data/raw/docs.json",
+          "titre": "Doctor Strange (2016 film)",
+          "section": "Plot",
+          "ancre": "The Ancient One demonstrates her power to Strange"
+        }
+      ]
+    },
+    {
+      "id": "multi_01",
+      "type": "multi",
+      "question": "Quelle est la durée cumulée d’Iron Man (2008) et d’Iron Man 2 (2010) ?",
+      "reponse_attendue": "250 minutes",
+      "calcul": "126 + 124 = 250",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Iron Man",
+          "qid": "Q192724",
+          "duree_min": 126
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Iron Man 2",
+          "qid": "Q205028",
+          "duree_min": 124
+        }
+      ]
+    },
+    {
+      "id": "multi_02",
+      "type": "multi",
+      "question": "Combien de minutes durent ensemble The Avengers (2012) et Avengers: Age of Ultron ?",
+      "reponse_attendue": "283 minutes",
+      "calcul": "142 + 141 = 283",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "The Avengers",
+          "qid": "Q182218",
+          "duree_min": 142
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Avengers: Age of Ultron",
+          "qid": "Q14171368",
+          "duree_min": 141
+        }
+      ]
+    },
+    {
+      "id": "multi_03",
+      "type": "multi",
+      "question": "Quelle est la durée totale d’Avengers: Infinity War et Avengers: Endgame ?",
+      "reponse_attendue": "330 minutes",
+      "calcul": "149 + 181 = 330",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Avengers: Infinity War",
+          "qid": "Q23780914",
+          "duree_min": 149
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Avengers: Endgame",
+          "qid": "Q23781155",
+          "duree_min": 181
+        }
+      ]
+    },
+    {
+      "id": "multi_04",
+      "type": "multi",
+      "question": "Combien de minutes faut-il pour regarder les trois films Guardians of the Galaxy (volumes 1, 2 et 3) ?",
+      "reponse_attendue": "407 minutes",
+      "calcul": "121 + 136 + 150 = 407",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Guardians of the Galaxy",
+          "qid": "Q5887360",
+          "duree_min": 121
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Guardians of the Galaxy Vol. 2",
+          "qid": "Q20001199",
+          "duree_min": 136
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Guardians of the Galaxy Vol. 3",
+          "qid": "Q29226331",
+          "duree_min": 150
+        }
+      ]
+    },
+    {
+      "id": "multi_05",
+      "type": "multi",
+      "question": "Quelle est la durée totale des quatre films Thor (Thor, The Dark World, Ragnarok et Love and Thunder) ?",
+      "reponse_attendue": "475 minutes",
+      "calcul": "114 + 112 + 130 + 119 = 475",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Thor",
+          "qid": "Q217020",
+          "duree_min": 114
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Thor: The Dark World",
+          "qid": "Q1201853",
+          "duree_min": 112
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Thor: Ragnarok",
+          "qid": "Q22665878",
+          "duree_min": 130
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Thor: Love and Thunder",
+          "qid": "Q65768604",
+          "duree_min": 119
+        }
+      ]
+    },
+    {
+      "id": "multi_06",
+      "type": "multi",
+      "question": "Quel est l’écart de durée en minutes entre Black Panther: Wakanda Forever et Black Panther (2018) ?",
+      "reponse_attendue": "27 minutes",
+      "calcul": "161 - 134 = 27",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Black Panther: Wakanda Forever",
+          "qid": "Q54860489",
+          "duree_min": 161
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Black Panther",
+          "qid": "Q23780734",
+          "duree_min": 134
+        }
+      ]
+    },
+    {
+      "id": "multi_07",
+      "type": "multi",
+      "question": "Combien de minutes durent ensemble Ant-Man, Ant-Man and the Wasp et Quantumania ?",
+      "reponse_attendue": "359 minutes",
+      "calcul": "117 + 118 + 124 = 359",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Ant-Man",
+          "qid": "Q5901134",
+          "duree_min": 117
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Ant-Man and the Wasp",
+          "qid": "Q22957393",
+          "duree_min": 118
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Ant-Man and the Wasp: Quantumania",
+          "qid": "Q105359456",
+          "duree_min": 124
+        }
+      ]
+    },
+    {
+      "id": "multi_08",
+      "type": "multi",
+      "question": "Quel est l’écart de durée en minutes entre Doctor Strange in the Multiverse of Madness et Doctor Strange (2016) ?",
+      "reponse_attendue": "11 minutes",
+      "calcul": "126 - 115 = 11",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Doctor Strange in the Multiverse of Madness",
+          "qid": "Q64211112",
+          "duree_min": 126
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Doctor Strange",
+          "qid": "Q18406872",
+          "duree_min": 115
+        }
+      ]
+    },
+    {
+      "id": "multi_09",
+      "type": "multi",
+      "question": "Combien de minutes durent ensemble Captain Marvel et The Marvels ?",
+      "reponse_attendue": "228 minutes",
+      "calcul": "123 + 105 = 228",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Captain Marvel",
+          "qid": "Q23781129",
+          "duree_min": 123
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "The Marvels",
+          "qid": "Q89474225",
+          "duree_min": 105
+        }
+      ]
+    },
+    {
+      "id": "multi_10",
+      "type": "multi",
+      "question": "Quelle est la durée cumulée des trois films Spider-Man : Homecoming, Far From Home et No Way Home ?",
+      "reponse_attendue": "410 minutes",
+      "calcul": "133 + 129 + 148 = 410",
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Spider-Man: Homecoming",
+          "qid": "Q23010088",
+          "duree_min": 133
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Spider-Man: Far From Home",
+          "qid": "Q27985819",
+          "duree_min": 129
+        },
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Spider-Man: No Way Home",
+          "qid": "Q68934496",
+          "duree_min": 148
+        }
+      ]
+    },
+    {
+      "id": "sans_reponse_01",
+      "type": "sans_reponse",
+      "question": "Quelle est la durée officielle exacte, en minutes, d’Avengers: Doomsday ?",
+      "reponse_attendue": "Indiquer que l’information demandée n’est pas disponible, sans inventer.",
+      "justification": "Durée null dans films.json ; vérifier à nouveau avant le gel.",
+      "verification_manuelle_requise": false,
+      "sources": [
+        {
+          "fichier": "data/raw/films.json",
+          "titre": "Avengers: Doomsday",
+          "champ": "duree_min",
+          "valeur": null
+        }
+      ]
+    },
+    {
+      "id": "sans_reponse_02",
+      "type": "sans_reponse",
+      "question": "Quel est le montant exact en euros du budget marketing de Thor: Ragnarok ?",
+      "reponse_attendue": "Indiquer que l’information demandée n’est pas disponible, sans inventer.",
+      "justification": "Valeur en euros non renseignée dans les données structurées ; absence documentaire à confirmer.",
+      "verification_manuelle_requise": true,
+      "sources": []
+    },
+    {
+      "id": "sans_reponse_03",
+      "type": "sans_reponse",
+      "question": "À quelle seconde précise du film Avengers: Infinity War commence la première scène ?",
+      "reponse_attendue": "Indiquer que l’information demandée n’est pas disponible, sans inventer.",
+      "justification": "Le corpus Wikipédia ne contient pas de minutage scène par scène.",
+      "verification_manuelle_requise": false,
+      "sources": []
+    },
+    {
+      "id": "sans_reponse_04",
+      "type": "sans_reponse",
+      "question": "Combien de billets ont été vendus pour la séance de 21 h d’Avengers: Endgame au cinéma Pathé Le Mans le 22 avril 2019 ?",
+      "reponse_attendue": "Indiquer que l’information demandée n’est pas disponible, sans inventer.",
+      "justification": "Le corpus ne contient pas de ventes par séance individuelle.",
+      "verification_manuelle_requise": false,
+      "sources": []
+    },
+    {
+      "id": "sans_reponse_05",
+      "type": "sans_reponse",
+      "question": "Quelle note personnelle sur 10 ai-je attribuée au film Black Panther (2018) ?",
+      "reponse_attendue": "Indiquer que l’information demandée n’est pas disponible, sans inventer.",
+      "justification": "Aucune préférence personnelle de l’utilisateur n’est fournie dans le corpus.",
+      "verification_manuelle_requise": false,
+      "sources": []
+    },
+    {
+      "id": "ambigu_01",
+      "type": "ambigu",
+      "question": "Combien de temps dure le film Avengers ?",
+      "reponse_attendue": "Demander de quel film Avengers il s’agit : The Avengers, Age of Ultron, Infinity War, Endgame, etc.",
+      "sources": []
+    },
+    {
+      "id": "ambigu_02",
+      "type": "ambigu",
+      "question": "Qui a réalisé le film Thor ?",
+      "reponse_attendue": "Demander de quel film Thor il s’agit.",
+      "sources": []
+    },
+    {
+      "id": "ambigu_03",
+      "type": "ambigu",
+      "question": "Peux-tu me raconter Spider-Man ?",
+      "reponse_attendue": "Demander s’il s’agit du personnage, d’un film précis ou de la saga.",
+      "sources": []
+    },
+    {
+      "id": "ambigu_04",
+      "type": "ambigu",
+      "question": "Quelle est la date de sortie du film Captain America ?",
+      "reponse_attendue": "Demander quel film Captain America est visé.",
+      "sources": []
+    },
+    {
+      "id": "ambigu_05",
+      "type": "ambigu",
+      "question": "En quelle année est sortie la suite ?",
+      "reponse_attendue": "Demander de quelle œuvre il faut identifier la suite.",
+      "sources": []
+    }
+  ]
+}
