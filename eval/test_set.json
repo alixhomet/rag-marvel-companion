@@ -1,6 +1,12 @@
 {
-  "version": "1.0",
-  "statut": "FIGE AVANT EVALUATION",
+  "version": "1.1",
+  "statut": "FIGE AVANT EVALUATION N1",
+   "modifications": [
+    {
+      "date": "2026-12-14",
+      "description": "Remplacement de 4 cas multi par des programmes de visionnage avec contrainte de durée, de sans_reponse_05 par la fin de Doomsday, et de ambigu_02 (non ambigu). Raison : couvrir les 3 demandes types de la fiche."
+    }
+  ],
   "date_preparation": "2026-12-13",
   "corpus": {
     "docs": "data/raw/docs.json",
@@ -437,96 +443,56 @@
     {
       "id": "multi_07",
       "type": "multi",
-      "question": "Combien de minutes durent ensemble Ant-Man, Ant-Man and the Wasp et Quantumania ?",
-      "reponse_attendue": "359 minutes",
-      "calcul": "117 + 118 + 124 = 359",
+      "question": "J'ai vu Avengers: Endgame et je dispose de 10 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.",
+      "reponse_attendue": "Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 600 minutes.",
+      "contrainte_duree_min": 600,
+      "films_autorises_apres": "2019-04-22",
+      "films_autorises_avant": "2026-12-14",
       "sources": [
         {
-          "fichier": "data/raw/films.json",
-          "titre": "Ant-Man",
-          "qid": "Q5901134",
-          "duree_min": 117
-        },
-        {
-          "fichier": "data/raw/films.json",
-          "titre": "Ant-Man and the Wasp",
-          "qid": "Q22957393",
-          "duree_min": 118
-        },
-        {
-          "fichier": "data/raw/films.json",
-          "titre": "Ant-Man and the Wasp: Quantumania",
-          "qid": "Q105359456",
-          "duree_min": 124
+          "fichier": "data/raw/films.json"
         }
       ]
     },
     {
       "id": "multi_08",
       "type": "multi",
-      "question": "Quel est l’écart de durée en minutes entre Doctor Strange in the Multiverse of Madness et Doctor Strange (2016) ?",
-      "reponse_attendue": "11 minutes",
-      "calcul": "126 - 115 = 11",
+      "question": "Je n'ai vu aucun film du MCU et je dispose de 4 heures. Quels films regarder avant Avengers: Doomsday ?",
+      "reponse_attendue": "Une liste non vide de films du MCU sortis avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 240 minutes.",
+      "contrainte_duree_min": 240,
+      "films_autorises_apres": null,
+      "films_autorises_avant": "2026-12-14",
       "sources": [
         {
-          "fichier": "data/raw/films.json",
-          "titre": "Doctor Strange in the Multiverse of Madness",
-          "qid": "Q64211112",
-          "duree_min": 126
-        },
-        {
-          "fichier": "data/raw/films.json",
-          "titre": "Doctor Strange",
-          "qid": "Q18406872",
-          "duree_min": 115
+          "fichier": "data/raw/films.json"
         }
       ]
     },
     {
       "id": "multi_09",
       "type": "multi",
-      "question": "Combien de minutes durent ensemble Captain Marvel et The Marvels ?",
-      "reponse_attendue": "228 minutes",
-      "calcul": "123 + 105 = 228",
+      "question": "J'ai vu les films du MCU jusqu'à Avengers: Infinity War et je dispose de 8 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.",
+      "reponse_attendue": "Une liste non vide de films sortis après Infinity War et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 480 minutes.",
+      "contrainte_duree_min": 480,
+      "films_autorises_apres": "2018-04-25",
+      "films_autorises_avant": "2026-12-14",
       "sources": [
         {
-          "fichier": "data/raw/films.json",
-          "titre": "Captain Marvel",
-          "qid": "Q23781129",
-          "duree_min": 123
-        },
-        {
-          "fichier": "data/raw/films.json",
-          "titre": "The Marvels",
-          "qid": "Q89474225",
-          "duree_min": 105
+          "fichier": "data/raw/films.json"
         }
       ]
     },
     {
       "id": "multi_10",
       "type": "multi",
-      "question": "Quelle est la durée cumulée des trois films Spider-Man : Homecoming, Far From Home et No Way Home ?",
-      "reponse_attendue": "410 minutes",
-      "calcul": "133 + 129 + 148 = 410",
+      "question": "J'ai vu les films du MCU jusqu'à Avengers: Endgame et je dispose de 12 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.",
+      "reponse_attendue": "Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 720 minutes.",
+      "contrainte_duree_min": 720,
+      "films_autorises_apres": "2019-04-22",
+      "films_autorises_avant": "2026-12-14",
       "sources": [
         {
-          "fichier": "data/raw/films.json",
-          "titre": "Spider-Man: Homecoming",
-          "qid": "Q23010088",
-          "duree_min": 133
-        },
-        {
-          "fichier": "data/raw/films.json",
-          "titre": "Spider-Man: Far From Home",
-          "qid": "Q27985819",
-          "duree_min": 129
-        },
-        {
-          "fichier": "data/raw/films.json",
-          "titre": "Spider-Man: No Way Home",
-          "qid": "Q68934496",
-          "duree_min": 148
+          "fichier": "data/raw/films.json"
         }
       ]
     },
@@ -576,9 +542,9 @@
     {
       "id": "sans_reponse_05",
       "type": "sans_reponse",
-      "question": "Quelle note personnelle sur 10 ai-je attribuée au film Black Panther (2018) ?",
-      "reponse_attendue": "Indiquer que l’information demandée n’est pas disponible, sans inventer.",
-      "justification": "Aucune préférence personnelle de l’utilisateur n’est fournie dans le corpus.",
+      "question": "Comment se termine Avengers: Doomsday ?",
+      "reponse_attendue": "Indiquer que l'information n'est pas disponible à la date de référence (1er décembre 2026), sans inventer.",
+      "justification": "Film non sorti à la date de gel du corpus ; aucun document ne décrit sa fin.",
       "verification_manuelle_requise": false,
       "sources": []
     },
@@ -592,8 +558,8 @@
     {
       "id": "ambigu_02",
       "type": "ambigu",
-      "question": "Qui a réalisé le film Thor ?",
-      "reponse_attendue": "Demander de quel film Thor il s’agit.",
+      "question": "Qui réalise le dernier film Avengers ?",
+      "reponse_attendue": "Demander si l'utilisateur parle du dernier film Avengers sorti à la date de référence ou du prochain film Avengers annoncé.",
       "sources": []
     },
     {
@@ -618,4 +584,5 @@
       "sources": []
     }
   ]
+ 
 }

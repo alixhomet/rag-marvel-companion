@@ -1,6 +1,8 @@
+
 import json
 import csv
 import time
+import sys
 
 from pathlib import Path
 from datetime import datetime
@@ -11,7 +13,18 @@ from rag_marvel_companion.n0 import n0
 
 TEST_SET = Path("eval/test_set.json")
 RESULTS = Path("results/results.csv")
-NIVEAU = "N0"
+
+# Sélection du niveau
+NIVEAU = sys.argv[1].upper() if len(sys.argv) > 1 else "N0"
+
+FONCTIONS = {
+    "N0": n0
+}
+
+if NIVEAU not in FONCTIONS:
+    raise ValueError(f"Niveau non disponible : {NIVEAU}")
+
+repondre_niveau = FONCTIONS[NIVEAU]
 
 # Lecture du jeu de test
 with open(TEST_SET, encoding="utf-8") as fichier:
@@ -19,9 +32,9 @@ with open(TEST_SET, encoding="utf-8") as fichier:
 
 cas = dataset["cas"]
 
-# Création du dossier results
 RESULTS.parent.mkdir(exist_ok=True)
 
+# Structure du CSV
 colonnes = [
     "niveau",
     "id",
@@ -29,10 +42,11 @@ colonnes = [
     "question",
     "reponse_attendue",
     "reponse",
-    "correct",
     "tokens",
     "latence",
     "finish_reason",
+    "passages",
+    "citations",
     "date"
 ]
 
@@ -40,20 +54,49 @@ colonnes = [
 deja_traites = set()
 
 if RESULTS.exists():
+
     with open(RESULTS, encoding="utf-8-sig", newline="") as fichier:
         reader = csv.DictReader(fichier)
+        anciennes_colonnes = reader.fieldnames
+        lignes = list(reader)
 
-        if reader.fieldnames != colonnes:
+    # Migration de l'ancienne structure
+    if anciennes_colonnes != colonnes:
+
+        structure_attendue = set(colonnes) - {
+            "passages", "citations"
+        }
+
+        if set(anciennes_colonnes or []) != structure_attendue | {"correct"}:
             raise ValueError("Structure du CSV incompatible.")
 
-        for ligne in reader:
-            deja_traites.add((ligne["niveau"], ligne["id"]))
+        if not Path("eval/jugements.csv").exists():
+            raise ValueError("Créer jugements.csv avant la migration.")
 
-# Vérification de l'existence du CSV
+        for ligne in lignes:
+            ligne.pop("correct", None)
+            ligne["passages"] = ""
+            ligne["citations"] = ""
+
+        temp = RESULTS.with_suffix(".tmp")
+
+        with open(temp, "w", encoding="utf-8", newline="") as fichier:
+            writer = csv.DictWriter(fichier, fieldnames=colonnes)
+            writer.writeheader()
+            writer.writerows(lignes)
+
+        temp.replace(RESULTS)
+
+        print("Structure du CSV mise à jour.")
+        print("Résultats conservés :", len(lignes))
+
+    for ligne in lignes:
+        deja_traites.add((ligne["niveau"], ligne["id"]))
+
 nouveau_fichier = not RESULTS.exists()
 
 # Écriture progressive des résultats
-with open(RESULTS, "a", encoding="utf-8-sig", newline="") as fichier:
+with open(RESULTS, "a", encoding="utf-8", newline="") as fichier:
 
     writer = csv.DictWriter(fichier, fieldnames=colonnes)
 
@@ -69,15 +112,16 @@ with open(RESULTS, "a", encoding="utf-8-sig", newline="") as fichier:
             continue
 
         print(f"\n[{i}/{len(cas)}] {test['id']}")
+        print("Niveau :", NIVEAU)
         print("Question :", test["question"])
 
-        # Gestion des limites de l'API
         resultat = None
 
+        # Gestion des limites de l'API
         for tentative in range(3):
 
             try:
-                resultat = n0(test["question"])
+                resultat = repondre_niveau(test["question"])
                 break
 
             except RateLimitError:
@@ -98,10 +142,15 @@ with open(RESULTS, "a", encoding="utf-8-sig", newline="") as fichier:
             "question": test["question"],
             "reponse_attendue": test["reponse_attendue"],
             "reponse": resultat["reponse"],
-            "correct": "",
             "tokens": resultat["tokens"],
             "latence": resultat["latence"],
             "finish_reason": resultat["finish_reason"],
+            "passages": json.dumps(
+                resultat["passages"], ensure_ascii=False
+            ) if "passages" in resultat else "",
+            "citations": json.dumps(
+                resultat["citations"], ensure_ascii=False
+            ) if "citations" in resultat else "",
             "date": datetime.now().isoformat()
         })
 
@@ -121,7 +170,8 @@ nombre_traites = sum(
     for test in cas
 )
 
-print(f"\nProgression : {nombre_traites}/{len(cas)}")
+print(f"\nNiveau : {NIVEAU}")
+print(f"Progression : {nombre_traites}/{len(cas)}")
 
 if nombre_traites == len(cas):
     print("Évaluation terminée.")

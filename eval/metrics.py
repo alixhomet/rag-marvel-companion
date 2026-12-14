@@ -1,19 +1,49 @@
+
 import csv
 from pathlib import Path
 from statistics import mean
 
 RESULTS = Path("results/results.csv")
+JUGEMENTS = Path("eval/jugements.csv")
 
 # Lecture des résultats
 with open(RESULTS, encoding="utf-8-sig", newline="") as fichier:
     lignes = list(csv.DictReader(fichier))
 
+# Lecture des jugements
+jugements = {}
+
+with open(JUGEMENTS, encoding="utf-8-sig", newline="") as fichier:
+
+    reader = csv.DictReader(fichier)
+
+    for ligne in reader:
+
+        identifiant = (ligne["niveau"], ligne["id"])
+
+        if identifiant in jugements:
+            raise ValueError(f"Jugement en double : {identifiant}")
+
+        if ligne["correct"] not in ("0", "1"):
+            raise ValueError(f"Jugement invalide : {identifiant}")
+
+        jugements[identifiant] = int(ligne["correct"])
+
+
+# Association des résultats aux jugements
+for ligne in lignes:
+
+    identifiant = (ligne["niveau"], ligne["id"])
+
+    ligne["correct"] = jugements.get(identifiant)
+
 
 def accuracy(lignes):
+
     if not lignes:
         return None
 
-    return 100 * sum(int(ligne["correct"]) for ligne in lignes) / len(lignes)
+    return 100 * sum(ligne["correct"] for ligne in lignes) / len(lignes)
 
 
 # Identification des niveaux disponibles
@@ -29,7 +59,14 @@ for niveau in niveaux:
     print(f"\n========== {niveau} ==========")
     print("Nombre de réponses :", len(donnees))
 
-    if any(ligne["correct"] not in ("0", "1") for ligne in donnees):
+    nombre_notes = sum(
+        ligne["correct"] is not None
+        for ligne in donnees
+    )
+
+    print("Nombre de jugements :", nombre_notes)
+
+    if nombre_notes != len(donnees):
         print("Notation incomplète.")
         continue
 
