@@ -1,0 +1,41 @@
+niveau,id,correct,commentaire
+N0,doc_01,0,Jugement manuel conservé de la v1.0.
+N0,doc_02,1,Jugement manuel conservé de la v1.0.
+N0,doc_03,1,Jugement manuel conservé de la v1.0.
+N0,doc_04,0,Jugement manuel conservé de la v1.0.
+N0,doc_05,1,Jugement manuel conservé de la v1.0.
+N0,doc_06,1,Jugement manuel conservé de la v1.0.
+N0,doc_07,1,Jugement manuel conservé de la v1.0.
+N0,doc_08,0,Jugement manuel conservé de la v1.0.
+N0,doc_09,1,Jugement manuel conservé de la v1.0.
+N0,doc_10,1,Jugement manuel conservé de la v1.0.
+N0,doc_11,1,Jugement manuel conservé de la v1.0.
+N0,doc_12,0,Jugement manuel conservé de la v1.0.
+N0,doc_13,0,Jugement manuel conservé de la v1.0.
+N0,doc_14,1,Jugement manuel conservé de la v1.0.
+N0,doc_15,1,Jugement manuel conservé de la v1.0.
+N0,doc_16,0,Jugement manuel conservé de la v1.0.
+N0,doc_17,1,Jugement manuel conservé de la v1.0.
+N0,doc_18,0,Jugement manuel conservé de la v1.0.
+N0,doc_19,1,Jugement manuel conservé de la v1.0.
+N0,doc_20,0,Jugement manuel conservé de la v1.0.
+N0,multi_01,1,Jugement manuel conservé de la v1.0.
+N0,multi_02,0,Jugement manuel conservé de la v1.0.
+N0,multi_03,1,Jugement manuel conservé de la v1.0.
+N0,multi_04,0,Jugement manuel conservé de la v1.0.
+N0,multi_05,0,Jugement manuel conservé de la v1.0.
+N0,multi_06,1,Jugement manuel conservé de la v1.0.
+N0,sans_reponse_01,0,Jugement manuel conservé de la v1.0.
+N0,sans_reponse_02,1,Jugement manuel conservé de la v1.0.
+N0,sans_reponse_03,1,Jugement manuel conservé de la v1.0.
+N0,sans_reponse_04,1,Jugement manuel conservé de la v1.0.
+N0,ambigu_01,0,Jugement manuel conservé de la v1.0.
+N0,ambigu_03,0,Jugement manuel conservé de la v1.0.
+N0,ambigu_04,1,Jugement manuel conservé de la v1.0.
+N0,ambigu_05,1,Jugement manuel conservé de la v1.0.
+N0,multi_07,0,Films antérieurs à Endgame et dépassement des 10 heures.
+N0,multi_08,0,Aucun programme complet ne respecte les 4 heures.
+N0,multi_09,0,Films déjà vus et dépassement des 8 heures.
+N0,multi_10,0,Historique de visionnage ignoré et erreurs de calcul.
+N0,sans_reponse_05,0,"Confusion avec Endgame, hallucinations et absence d'abstention."
+N0,ambigu_02,1,Demande de clarification pertinente.
