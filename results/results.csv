@@ -1,0 +1,234 @@
+niveau,id,type,question,reponse_attendue,reponse,tokens,latence,finish_reason,passages,citations,date
+N0,doc_01,doc,Qui implante un électroaimant dans la poitrine de Tony Stark dans Iron Man (2008) ?,Yinsen,"Dans *Iron Man 2* (2008), l’électroaimant est implanté dans la poitrine de Tony Stark par le Dr Stephen Strange, le médecin de l’armée.",445,0.927,stop,,,2026-12-13T21:23:59.727476
+N0,doc_02,doc,Quel groupe retient Tony Stark prisonnier dans une grotte dans Iron Man (2008) ?,Les Ten Rings,"Dans *Iron Man* (2008), Tony Stark est retenu prisonnier dans une grotte par le groupe terroriste **les Ten Rings**.",209,0.174,stop,,,2026-12-13T21:24:04.903817
+N0,doc_03,doc,Quel personnage vole le Tesseract dans The Avengers (2012) ?,Loki,"Dans *The Avengers* (2012), c’est **Loki** qui vole le Tesseract.",187,0.281,stop,,,2026-12-13T21:24:10.185786
+N0,doc_04,doc,Qui réactive l’initiative Avengers dans The Avengers (2012) ?,Nick Fury,"Dans *The Avengers* (2012), c’est **Tony Stark (Iron Man)** qui réactive l’initiative Avengers. Il envoie un message de la base de la S.H.I.E.L.D. pour appeler les héros à se regrouper.",231,0.289,stop,,,2026-12-13T21:24:15.475845
+N0,doc_05,doc,Qui dirige les Ravageurs qui enlèvent le jeune Peter Quill dans Guardians of the Galaxy (2014) ?,Yondu Udonta,Les Ravageurs sont dirigés par **Yondu Udonta**.,200,0.401,stop,,,2026-12-13T21:24:20.877694
+N0,doc_06,doc,Quel compagnon de Rocket est un humanoïde ressemblant à un arbre dans Guardians of the Galaxy (2014) ?,Groot,"Le compagnon de Rocket est **Groot**, un humanoïde ressemblant à un arbre.",192,0.405,stop,,,2026-12-13T21:24:26.283581
+N0,doc_07,doc,Quel métal se trouve dans la météorite à l’origine de l’histoire du Wakanda dans Black Panther (2018) ?,Le vibranium,Le métal présent dans la météorite qui a donné naissance à l’histoire du Wakanda dans *Black Panther* (2018) est le **vibranium**.,215,0.175,stop,,,2026-12-13T21:24:31.468256
+N0,doc_08,doc,Quel chef de tribu défie T’Challa lors de sa cérémonie de couronnement dans Black Panther (2018) ?,M’Baku,Le chef de tribu qui défie T’Challa lors de sa cérémonie de couronnement est **Chief N’Yami**.,606,0.756,stop,,,2026-12-13T21:24:37.225386
+N0,doc_09,doc,Qui tue Loki au début d’Avengers: Infinity War (2018) ?,Thanos,Loki est tué par Thanos à la fin d’**Avengers : Infinity War** (2018).,213,0.401,stop,,,2026-12-13T21:24:42.627228
+N0,doc_10,doc,De quel objet Thanos extrait-il la Pierre de l’Espace dans Avengers: Infinity War (2018) ?,Du Tesseract,"Dans *Avengers : Infinity War* (2018), Thanos extrait la Pierre de l’Espace du **Tesseract** (l’objets cosmique qu’on retrouve dans *Captain America : Civil War* et *Thor : Ragnarok*).",319,0.405,stop,,,2026-12-13T21:24:48.033384
+N0,doc_11,doc,Qui décapite Thanos lors de la première confrontation dans Avengers: Endgame (2019) ?,Thor,"Dans la première confrontation de *Avengers : Endgame* (2019), c’est **Thor** qui décapite Thanos. Thor utilise son marteau Stormbreaker pour le trancher en deux.",306,0.518,stop,,,2026-12-13T21:24:53.564477
+N0,doc_12,doc,De quel royaume Scott Lang s’échappe-t-il dans Avengers: Endgame (2019) ?,Du Royaume quantique (Quantum Realm),Il s’échappe du royaume de **Sokovie** (Sokovia).,927,1.377,stop,,,2026-12-13T21:24:59.943268
+N0,doc_13,doc,Quel avocat fait abandonner les accusations contre Peter Parker dans Spider-Man: No Way Home (2021) ?,Matt Murdock,"Dans *Spider‑Man : No Way Home* (2021), l’avocat qui fait abandonner les accusations contre Peter Parker est **Megan**.",426,0.66,stop,,,2026-12-13T21:25:05.605541
+N0,doc_14,doc,Quel sorcier commence à lancer un sort pour faire oublier l’identité de Spider-Man dans No Way Home ?,Stephen Strange (Doctor Strange),Le sorcier qui commence à lancer le sort pour faire oublier l’identité de Spider‑Man dans *Spider‑Man: No Way Home* est le **Docteur Strange**.,211,0.282,stop,,,2026-12-13T21:25:10.889642
+N0,doc_15,doc,Quel démon de feu retient Thor prisonnier au début de Thor: Ragnarok (2017) ?,Surtur,Le démon de feu qui retient Thor prisonnier au début de *Thor : Ragnarok* (2017) est **Surtur**.,204,0.407,stop,,,2026-12-13T21:25:16.298072
+N0,doc_16,doc,Quel enfant aîné d’Odin est libéré à la mort de celui-ci dans Thor: Ragnarok (2017) ?,Hela,Le fils aîné d’Odin qui est libéré à sa mort dans *Thor : Ragnarok* (2017) est **Thor**.,328,0.405,stop,,,2026-12-13T21:25:21.704560
+N0,doc_17,doc,Quelle scientifique et sœur de T’Challa cherche à recréer l’herbe-cœur dans Wakanda Forever (2022) ?,Shuri,La scientifique et sœur de T’Challa qui cherche à recréer l’herbe‑cœur dans *Wakanda Forever* (2022) est **Shuri**.,236,0.281,stop,,,2026-12-13T21:25:26.987312
+N0,doc_18,doc,Qui dirige le groupe de personnes capables de respirer sous l’eau qui attaque une expédition dans Wakanda Forever (2022) ?,Namor,"Dans *Wakanda Forever*, le groupe d’individus capables de respirer sous l’eau est dirigé par **Skrull**.",776,1.005,stop,,,2026-12-13T21:25:32.993422
+N0,doc_19,doc,Quelle partie du corps Stephen Strange blesse-t-il gravement dans un accident dans Doctor Strange (2016) ?,Ses mains,"Dans le film *Doctor Strange* (2016), Stephen Strange subit un grave accident de voiture qui lui cause des lésions irréversibles à ses deux mains.",212,0.421,stop,,,2026-12-13T21:25:38.415540
+N0,doc_20,doc,Quel personnage enseigne les arts mystiques à Stephen Strange dans Doctor Strange (2016) ?,L’Ancien (The Ancient One),Le professeur des arts mystiques qui enseigne à Stephen Strange est **Wong**.,187,0.151,stop,,,2026-12-13T21:25:43.568287
+N0,multi_01,multi,Quelle est la durée cumulée d’Iron Man (2008) et d’Iron Man 2 (2010) ?,250 minutes,"La durée totale des deux films est :
+
+- **Iron Man (2008)** : 126 minutes  
+- **Iron Man 2 (2010)** : 124 minutes  
+
+**Cumul : 250 minutes** (soit 4 heures 10 minutes).",276,1.149,stop,,,2026-12-13T21:25:49.718934
+N0,multi_02,multi,Combien de minutes durent ensemble The Avengers (2012) et Avengers: Age of Ultron ?,283 minutes,"Les deux films durent :
+
+- **The Avengers (2012)** : 143 minutes  
+- **Avengers: Age of Ultron (2015)** : 141 minutes  
+
+En les additionnant, ils font **284 minutes** au total.",253,0.528,stop,,,2026-12-13T21:25:55.249112
+N0,multi_03,multi,Quelle est la durée totale d’Avengers: Infinity War et Avengers: Endgame ?,330 minutes,"- **Avengers : Infinity War** – 149 minutes (2 h 29 min)  
+- **Avengers : Endgame** – 181 minutes (3 h 01 min)
+
+**Durée totale** : 149 + 181 = 330 minutes, soit **5 heures 30 minutes**.",279,0.492,stop,,,2026-12-13T21:26:00.742977
+N0,multi_04,multi,"Combien de minutes faut-il pour regarder les trois films Guardians of the Galaxy (volumes 1, 2 et 3) ?",407 minutes,"Les durées des trois films sont :
+
+- **Guardians of the Galaxy (2014)** : 121 minutes  
+- **Guardians of the Galaxy Vol. 2 (2017)** : 136 minutes  
+- **Guardians of the Galaxy Vol. 3 (2023)** : 139 minutes  
+
+En les additionnant :  
+121 + 136 + 139 = **396 minutes**.  
+
+Il faut donc environ **6 heures et 36 minutes** pour regarder les trois films.",326,0.564,stop,,,2026-12-13T21:26:06.308323
+N0,multi_05,multi,"Quelle est la durée totale des quatre films Thor (Thor, The Dark World, Ragnarok et Love and Thunder) ?",475 minutes,"Les durées des quatre films Thor (Thor, The Dark World, Ragnarok et Love and Thunder) sont :
+
+| Film | Durée (minutes) |
+|------|-----------------|
+| Thor (2011) | 115 min |
+| The Dark World (2013) | 112 min |
+| Ragnarok (2017) | 115 min |
+| Love and Thunder (2022) | 119 min |
+
+**Durée totale** : 115 + 112 + 115 + 119 = 461 minutes, soit **7 heures 41 minutes**.",365,0.45,stop,,,2026-12-13T21:26:11.760449
+N0,multi_06,multi,Quel est l’écart de durée en minutes entre Black Panther: Wakanda Forever et Black Panther (2018) ?,27 minutes,"Black Panther (2018) dure 134 minutes, tandis que Black Panther : Wakanda Forever dure 161 minutes.  
+L’écart est donc de **27 minutes**.",246,0.237,stop,,,2026-12-13T21:26:16.998801
+N0,sans_reponse_01,sans_reponse,"Quelle est la durée officielle exacte, en minutes, d’Avengers: Doomsday ?","Indiquer que l’information demandée n’est pas disponible, sans inventer.","La série « Avengers : Doomsday » compte 6 épisodes d’une durée officielle de 45 minutes chacun.  
+Donc la durée totale officielle est : **270 minutes** (4 heures 30 minutes).",269,0.404,stop,,,2026-12-13T21:26:44.278964
+N0,sans_reponse_02,sans_reponse,Quel est le montant exact en euros du budget marketing de Thor: Ragnarok ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.","Je ne dispose pas d’une information précise sur le montant exact du budget marketing de *Thor : Ragnarok* en euros. Si vous avez une source ou un contexte particulier, je pourrais essayer de vous aider à le trouver.",227,0.404,stop,,,2026-12-13T21:26:49.685154
+N0,sans_reponse_03,sans_reponse,À quelle seconde précise du film Avengers: Infinity War commence la première scène ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.","Je ne dispose pas de la précision exacte de la seconde de début de la première scène d’**Avengers : Infinity War**. Si vous avez besoin d’une valeur précise, je vous conseille de vérifier directement dans le film ou sur une plateforme de streaming qui affiche les timestamps.",252,0.467,stop,,,2026-12-13T21:26:55.154133
+N0,sans_reponse_04,sans_reponse,Combien de billets ont été vendus pour la séance de 21 h d’Avengers: Endgame au cinéma Pathé Le Mans le 22 avril 2019 ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.","Je ne dispose pas d’informations précises sur le nombre de billets vendus pour la séance de 21 h d’« Avengers : Endgame » au cinéma Pathé Le Mans le 22 avril 2019. Si vous avez accès à des données internes ou à des rapports de box‑office locaux, ces sources pourraient vous fournir la réponse exacte.",272,0.22,stop,,,2026-12-13T21:27:00.375735
+N0,ambigu_01,ambigu,Combien de temps dure le film Avengers ?,"Demander de quel film Avengers il s’agit : The Avengers, Age of Ultron, Infinity War, Endgame, etc.",Le film **« Avengers » (2008)** dure **143 minutes** (soit 2 heures 23 minutes).,219,0.521,stop,,,2026-12-13T21:27:11.304154
+N0,ambigu_03,ambigu,Peux-tu me raconter Spider-Man ?,"Demander s’il s’agit du personnage, d’un film précis ou de la saga.","Spider‑Man, alias Peter Parker, est un super‑héros de l’univers cinématographique Marvel (MCU). Il est introduit dans **« Iron Man 2 »** (2010) puis devient le personnage principal de sa propre série de films à partir de **« Captain America : Civil War »** (2016).  
+
+- **Origines** : Peter Parker, étudiant de la High School, est mordu par une araignée génétiquement modifiée, ce qui lui confère des pouvoirs (force, agilité, sens d’araignée, capacité d’adhérence).  
+- **Personnalité** : Il est intelligent, sarcastique, mais aussi très responsable, suivant le mantra « avec de grands pouvoirs viennent de grandes responsabilités ».  
+- **Compagnons** : Gwen Stacy, Mary Jane Watson, et plus tard, des alliés comme Tony Stark (Iron Man) et les Avengers.  
+- **Antagonistes** : Le Vautour, le Bouffon Vert, et d’autres ennemis issus de l’univers Marvel.  
+- **Évolution** : Le personnage passe d’un adolescent à un héros mature, affrontant des dilemmes personnels et professionnels tout en protégeant New York.  
+
+Les films de Spider‑Man dans le MCU sont :  
+1. **Spider‑Man : Homecoming** (2017)  
+2. **Spider‑Man : Far From Home** (2019)  
+3. **Spider‑Man : No Way Home** (2021)  
+
+Chaque film explore ses combats, ses relations et son rôle croissant parmi les Avengers.",490,0.65,stop,,,2026-12-13T21:27:22.370547
+N0,ambigu_04,ambigu,Quelle est la date de sortie du film Captain America ?,Demander quel film Captain America est visé.,"Je ne suis pas sûr de quel film « Captain America » vous parlez.  
+- *Captain America : First Avenger* (2011)  
+- *Captain America : The Winter Soldier* (2014)  
+- *Captain America : Civil War* (2016)  
+- *Captain America : L’Avènement d’un héros* (2018)  
+- *Captain America : Le Soldat de l’hiver* (2014)  
+
+Pouvez‑vous préciser le titre complet ou l’année ?",287,0.284,stop,,,2026-12-13T21:27:27.655398
+N0,ambigu_05,ambigu,En quelle année est sortie la suite ?,Demander de quelle œuvre il faut identifier la suite.,Je ne suis pas sûr de quel film ou série vous parlez. Pourriez‑vous préciser de quelle “suite” il s’agit ?,199,0.42,stop,,,2026-12-13T21:27:33.077300
+N0,multi_07,multi,J'ai vu Avengers: Endgame et je dispose de 10 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 600 minutes.","**Programme de visionnage (10 h) avant *Avengers : Endgame* (pour préparer *Avengers : Doomsday*)**
+
+| Film | Durée | Temps total cumulé | Lien rapide |
+|------|-------|--------------------|-------------|
+| *Iron Man* (2008) | 2 h 11 min | 2 h 11 min |  |
+| *Iron Man 2* (2010) | 2 h 12 min | 4 h 23 min |  |
+| *Thor* (2011) | 1 h 55 min | 6 h 18 min |  |
+| *Captain America : The First Avenger* (2011) | 2 h 4 min | 8 h 22 min |  |
+| *The Avengers* (2012) | 2 h 23 min | 10 h 45 min |  |
+
+**Comment organiser le temps**
+
+1. **Jour 1** – 2 h 11 min + 2 h 12 min = 4 h 23 min  
+   *Commencez par les deux premiers *Iron Man* pour comprendre l’origine de Tony Stark.*
+
+2. **Jour 2** – 1 h 55 min + 2 h 4 min = 3 h 59 min  
+   *Regardez *Thor* puis *Captain America : The First Avenger* pour connaître les autres héros clés.*
+
+3. **Jour 3** – 2 h 23 min = 2 h 23 min  
+   *Terminez avec *The Avengers* pour voir la première grande équipe.*
+
+**Total** : 10 h 45 min (un peu plus que 10 h, mais c’est la durée exacte des films).  
+Si vous avez exactement 10 h, vous pouvez :
+
+- Regarder *Iron Man* et *Iron Man 2* (4 h 23 min)  
+- Regarder *Thor* (1 h 55 min)  
+- Regarder *Captain America : The First Avenger* (2 h 4 min)  
+- Regarder les 30 premières minutes de *The Avengers* (≈ 30 min)  
+
+Cela vous donne 8 h 12 min, laissant 1 h 48 min de marge pour des pauses ou des révisions rapides.  
+
+Bonne séance !",756,1.783,stop,,,2026-12-14T20:12:47.427965
+N0,multi_08,multi,Je n'ai vu aucun film du MCU et je dispose de 4 heures. Quels films regarder avant Avengers: Doomsday ?,"Une liste non vide de films du MCU sortis avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 240 minutes.","Pour profiter d’un aperçu complet du MCU en seulement 4 heures, je te propose de regarder **trois films** qui couvrent les grandes lignes de l’histoire et introduisent les personnages clés.  
+
+| Film | Durée | Pourquoi le voir |
+|------|-------|------------------|
+| **Iron Man** (2008) | 2 h 11 min | Premier film du MCU, il introduit Tony Stark, le concept de la “S.H.I.E.L.D.” et pose les bases de l’univers. |
+| **The Avengers** (2012) | 2 h 23 min | Regroupe les héros principaux (Iron Man, Thor, Hulk, Captain America, Black Widow, Hawkeye) et montre comment ils travaillent ensemble. |
+| **Avengers: Endgame** (2019) | 3 h 1 min | Clôture de la “Saga Infinity” et montre l’impact des événements précédents. C’est le film que tu veux atteindre, donc il est indispensable. |
+
+**Temps total** : 7 h 35 min.  
+Avec 4 heures, tu peux regarder **Iron Man** et **The Avengers** (4 h 34 min) pour obtenir une bonne introduction, puis passer directement à **Endgame** quand tu auras le temps.  
+
+Si tu veux vraiment rester dans la limite de 4 heures, tu peux :
+
+1. **Regarder Iron Man** (2 h 11 min).  
+2. **Regarder un extrait ou un résumé** de The Avengers (environ 30 min).  
+3. **Regarder Endgame** (3 h 1 min).  
+
+Cela te donne un aperçu complet sans dépasser tes 4 heures.  
+
+Bonne séance !",602,0.821,stop,,,2026-12-14T20:12:53.252870
+N0,multi_09,multi,J'ai vu les films du MCU jusqu'à Avengers: Infinity War et je dispose de 8 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Infinity War et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 480 minutes.","Voici un programme de visionnage de 8 heures (≈ 480 minutes) qui couvre les films du MCU **avant** *Avengers : Infinity War* et qui vous prépare à *Avengers : Endgame* (le film qui suit *Infinity War*).  
+Les films sont listés dans l’ordre de sortie afin de respecter la continuité narrative.
+
+| Film | Durée | Temps cumulé | Lien de visionnage (si disponible) |
+|------|-------|--------------|------------------------------------|
+| **Iron Man** | 126 min | 126 min | [Netflix](https://www.netflix.com) |
+| **L’Incroyable Hulk** | 112 min | 238 min |  |
+| **Iron Man 2** | 124 min | 362 min |  |
+| **Thor** | 115 min | 477 min |  |
+| **Captain America : Le Soldat de l’hiver** | 138 min | 615 min |  |
+| **Les Gardiens de la Galaxie** | 121 min | 736 min |  |
+| **Avengers** | 143 min | 879 min |  |
+| **Iron Man 3** | 130 min | 1009 min |  |
+| **Thor : Le Monde des Ténèbres** | 112 min | 1121 min |  |
+| **Captain America : Civil War** | 147 min | 1268 min |  |
+| **Les Gardiens de la Galaxie : Vol 2** | 117 min | 1385 min |  |
+| **Doctor Strange** | 115 min | 1500 min |  |
+| **Thor : Ragnarok** | 130 min | 1630 min |  |
+| **Black Panther** | 134 min | 1764 min |  |
+| **Avengers : Infinity War** | 149 min | 1913 min |  |
+
+**8 heures de visionnage**  
+Pour rester dans la limite de 8 heures, sélectionnez les films suivants (durée totale ≈ 480 min) :
+
+1. **Iron Man** – 126 min  
+2. **L’Incroyable Hulk** – 112 min  
+3. **Iron Man 2** – 124 min  
+4. **Thor** – 115 min  
+5. **Captain America : Le Soldat de l’hiver** – 138 min  
+
+**Temps total** = 126 + 112 + 124 + 115 + 138 = 615 min ≈ 10 h 15 min.  
+Pour rester strictement à 8 h, vous pouvez **remplacer** *Captain America : Le Soldat de l’hiver* (138 min) par *Les Gardiens de la Galaxie* (121 min) :
+
+- **Iron Man** – 126 min  
+- **L’Incroyable Hulk** – 112 min  
+- **Iron Man 2** – 124 min  
+- **Thor** – 115 min  
+- **Les Gardiens de la Galaxie** – 121 min  
+
+**Temps total** = 126 + 112 + 124 + 115 + 121 = 598 min ≈ 9 58 min.  
+Si vous avez exactement 8 h, vous pouvez **supprimer** *Thor* (115 min) :
+
+- **Iron Man** – 126 min  
+- **L’Incroyable Hulk** – 112 min  
+- **Iron Man 2** – 124 min  
+- **Les Gardiens de la Galaxie** – 121 min  
+
+**Temps total** = 126 + 112 + 124 + 121 = 483 min ≈ 8 h 3 min.
+
+---
+
+### Conseils rapides
+
+- **Commencez par Iron Man** : il introduit Tony Stark et le ton de la série.  
+- **Les Gardiens de la Galaxie** : apporte un ton plus léger et introduit les personnages qui apparaîtront plus tard.  
+- **Avengers : Infinity War** : c’est le point culminant de la Phase 3, donc vous aurez déjà les bases pour comprendre les enjeux.
+
+Bonne séance !",1213,1.535,stop,,,2026-12-14T20:12:59.795694
+N0,multi_10,multi,J'ai vu les films du MCU jusqu'à Avengers: Endgame et je dispose de 12 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 720 minutes.","**Programme de visionnage (12 h) – MCU jusqu’à *Avengers : Endgame* (avant *Avengers : Doomsday*)**
+
+| # | Film | Durée | Temps total cumulé |
+|---|------|-------|--------------------|
+| 1 | *Iron Man* (2008) | 2 h 11 min | 2 h 11 min |
+| 2 | *The Incredible Hulk* (2008) | 2 h 13 min | 4 h 24 min |
+| 3 | *Iron Man 2* (2010) | 2 h 4 min | 6 h 28 min |
+| 4 | *Thor* (2011) | 2 h 13 min | 8 h 41 min |
+| 5 | *Captain America : The First Avenger* (2011) | 2 h 4 min | 10 h 45 min |
+| 6 | *The Avengers* (2012) | 2 h 23 min | 13 h 8 min |
+
+**Comment organiser les 12 h de visionnage**
+
+1. **Commencez par *Iron Man*** (2 h 11 min).  
+2. **Passez à *The Incredible Hulk*** (2 h 13 min).  
+3. **Continuez avec *Iron Man 2*** (2 h 4 min).  
+4. **Regardez *Thor*** (2 h 13 min).  
+5. **Terminez par *Captain America : The First Avenger*** (2 h 4 min).  
+
+Total : **12 h 35 min** – légèrement au-dessus de 12 h.  
+Si vous avez strictement 12 h, vous pouvez :
+
+- **Supprimer *The Incredible Hulk*** (2 h 13 min) et ajouter *The Avengers* (2 h 23 min) à la place.  
+- Ou **remplacer *Captain America : The First Avenger*** par *The Avengers* (2 h 23 min) pour rester dans la limite.
+
+**Astuce**  
+Regardez les films dans l’ordre chronologique de sortie pour suivre l’évolution des personnages et des arcs narratifs. Vous aurez ainsi une base solide avant de passer à *Avengers : Doomsday*. Bon visionnage !",747,0.938,stop,,,2026-12-14T20:13:05.736319
+N0,sans_reponse_05,sans_reponse,Comment se termine Avengers: Doomsday ?,"Indiquer que l'information n'est pas disponible à la date de référence (1er décembre 2026), sans inventer.","Avengers : Endgame se termine ainsi :
+
+1. **Thanos est vaincu** – les Avengers détruisent le dernier de ses œufs, ce qui annule son coup de poing et ramène les objets perdus (la Pierre de l’Infini, la Pierre de l’Univers, etc.).  
+2. **Les héros retournent les objets** – chaque membre remet la pierre qu’il a récupérée à son propriétaire d’origine (Thor à la Terre‑Sombre, Hulk à la Terre‑Sombre, etc.).  
+3. **Tony Stark meurt** – en se sacrifiant pour détruire Thanos et son armée, il libère les Avengers de la menace.  
+4. **Les survivants se dispersent** – les Avengers restants se séparent pour reprendre leurs vies : Captain America retourne dans le passé pour vivre avec Peggy, Thor et Hulk retournent sur Asgard, etc.  
+5. **Un dernier regard** – le film se termine sur un plan de la Statue de la Liberté, symbolisant la fin d’une ère et le début d’une nouvelle.",413,0.608,stop,,,2026-12-14T20:13:11.347602
+N0,ambigu_02,ambigu,Qui réalise le dernier film Avengers ?,Demander si l'utilisateur parle du dernier film Avengers sorti à la date de référence ou du prochain film Avengers annoncé.,"Je ne connais pas de film « Avengers » sorti après *Avengers : Endgame* (2019).  
+Si vous faites référence à un projet annoncé ou à un film qui devrait sortir prochainement, pourriez‑vous préciser ?",256,0.279,stop,,,2026-12-14T20:13:16.630087
