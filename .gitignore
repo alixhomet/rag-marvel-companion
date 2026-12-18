@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Données générées par nos scripts (se recréent avec chunking.py)
+data/processed/

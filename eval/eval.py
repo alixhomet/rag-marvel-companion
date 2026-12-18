@@ -9,7 +9,7 @@ from datetime import datetime
 from groq import RateLimitError
 
 from rag_marvel_companion.n0 import n0
-
+from rag_marvel_companion.n1 import n1
 
 TEST_SET = Path("eval/test_set.json")
 RESULTS = Path("results/results.csv")
@@ -18,7 +18,8 @@ RESULTS = Path("results/results.csv")
 NIVEAU = sys.argv[1].upper() if len(sys.argv) > 1 else "N0"
 
 FONCTIONS = {
-    "N0": n0
+    "N0": n0,
+    "N1": n1,
 }
 
 if NIVEAU not in FONCTIONS:
