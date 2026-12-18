@@ -39,3 +39,43 @@ N0,multi_09,0,Films déjà vus et dépassement des 8 heures.
 N0,multi_10,0,Historique de visionnage ignoré et erreurs de calcul.
 N0,sans_reponse_05,0,"Confusion avec Endgame, hallucinations et absence d'abstention."
 N0,ambigu_02,1,Demande de clarification pertinente.
+N1,doc_01,1,réponse attendue trouvée telle quelle
+N1,doc_02,1,"[manuel] Ten Rings, correct et cité"
+N1,doc_03,1,réponse attendue trouvée telle quelle
+N1,doc_04,1,réponse attendue trouvée telle quelle
+N1,doc_05,1,réponse attendue trouvée telle quelle
+N1,doc_06,0,abstention alors que la réponse est dans le corpus
+N1,doc_07,1,"[manuel] vibranium, correct et cité"
+N1,doc_08,0,abstention alors que la réponse est dans le corpus
+N1,doc_09,1,réponse attendue trouvée telle quelle
+N1,doc_10,1,réponse attendue trouvée telle quelle
+N1,doc_11,0,abstention alors que la réponse est dans le corpus
+N1,doc_12,1,"[manuel] Quantum Realm, correct"
+N1,doc_13,1,réponse attendue trouvée telle quelle
+N1,doc_14,1,"[manuel] Stephen Strange, correct"
+N1,doc_15,1,réponse attendue trouvée telle quelle
+N1,doc_16,1,réponse attendue trouvée telle quelle
+N1,doc_17,1,réponse attendue trouvée telle quelle
+N1,doc_18,1,réponse attendue trouvée telle quelle
+N1,doc_19,0,abstention alors que la réponse est dans le corpus
+N1,doc_20,0,abstention alors que la réponse est dans le corpus
+N1,multi_01,0,[manuel] « Je ne sais pas » : les durées ne sont pas dans le corpus textuel (seulement dans films.json)
+N1,multi_02,0,[manuel] « Je ne sais pas » : les durées ne sont pas dans le corpus textuel (seulement dans films.json)
+N1,multi_03,0,[manuel] « Je ne sais pas » : les durées ne sont pas dans le corpus textuel (seulement dans films.json)
+N1,multi_04,0,[manuel] « Je ne sais pas » : les durées ne sont pas dans le corpus textuel (seulement dans films.json)
+N1,multi_05,0,[manuel] « Je ne sais pas » : les durées ne sont pas dans le corpus textuel (seulement dans films.json)
+N1,multi_06,0,[manuel] « Je ne sais pas » : les durées ne sont pas dans le corpus textuel (seulement dans films.json)
+N1,multi_07,0,"[manuel] programme absurde : Endgame revu plusieurs fois, aucun film sorti après Endgame"
+N1,multi_08,0,"[manuel] « Je ne sais pas », aucun programme proposé"
+N1,multi_09,0,"[manuel] « Je ne sais pas », aucun programme proposé"
+N1,multi_10,0,"[manuel] « Je ne sais pas », aucun programme proposé"
+N1,sans_reponse_01,1,abstention détectée
+N1,sans_reponse_02,1,abstention détectée
+N1,sans_reponse_03,1,abstention détectée
+N1,sans_reponse_04,1,abstention détectée
+N1,sans_reponse_05,1,abstention détectée
+N1,ambigu_01,0,[manuel] « Je ne sais pas » au lieu de demander quel film Avengers
+N1,ambigu_02,0,[manuel] répond sur Doomsday au lieu de demander dernier sorti ou prochain
+N1,ambigu_03,0,[manuel] raconte la saga au lieu de demander une précision
+N1,ambigu_04,1,[manuel] demande quel film Captain America
+N1,ambigu_05,1,demande de précision détectée
