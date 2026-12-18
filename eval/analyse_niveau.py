@@ -31,9 +31,12 @@ MOTS_CLARIFICATION = ["preciser", "precision", "voulez-vous dire", "parlez-vous"
 
 def normaliser(texte):
     """Minuscules, sans accents, apostrophes unifiées, espaces simples."""
-    texte = unicodedata.normalize("NFKD", (texte or "").lower().replace("’", "'"))
+    texte = (texte or "").lower().replace("’", "'")
+    for tiret in ["\u2011", "\u2010", "\u2013"]:
+        texte = texte.replace(tiret, "-")
+    texte = unicodedata.normalize("NFKD", texte)
     texte = "".join(c for c in texte if not unicodedata.combining(c))
-    return re.sub(r"\s+", " ", texte).strip()
+    return re.sub(r"\s+", " ", texte).replace(" :", ":").strip()
 
 
 def lire_json_colonne(valeur):
@@ -50,13 +53,26 @@ def longueur_titre(film):
     return len(film["titre"])
 
 
-def films_cites(reponse, films):
+MOTS_EXCLUSION = ["ne sont pas inclus", "non inclus", "pas inclus", "depasseraient", "exclus"]
+
+
+def films_cites(reponse, films, question=""):
     """Films de films.json cités dans la réponse (titres les plus longs d'abord, pour
-    ne pas compter "Thor" dans "Thor: Love and Thunder")."""
+    ne pas compter "Thor" dans "Thor: Love and Thunder").
+    On ignore la liste des films "non inclus" et les films déjà cités dans la question
+    (film déjà vu, Avengers: Doomsday)."""
     texte = normaliser(reponse)
+    for mot in MOTS_EXCLUSION:
+        position = texte.find(mot)
+        if position != -1:
+            texte = texte[:position]
+    question = normaliser(question)
     trouves = []
     for film in sorted(films, key=longueur_titre, reverse=True):
         titre = normaliser(film["titre"])
+        if titre and titre in question:
+            texte = texte.replace(titre, " ")
+            continue
         if titre and titre in texte:
             trouves.append(film)
             texte = texte.replace(titre, " ")
@@ -65,7 +81,7 @@ def films_cites(reponse, films):
 
 def verifier_programme(cas, reponse, films):
     """Programme de visionnage : films autorisés, durée totale <= contrainte."""
-    choisis = films_cites(reponse, films)
+    choisis = films_cites(reponse, films, cas.get("question", ""))
     if not choisis:
         return None, "aucun titre anglais reconnu (titres en français ?) : à vérifier"
     total = sum(f["duree_min"] or 0 for f in choisis)

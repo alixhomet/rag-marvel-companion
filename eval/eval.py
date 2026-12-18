@@ -1,4 +1,3 @@
-
 import json
 import csv
 import time
@@ -6,10 +5,11 @@ import sys
 
 from pathlib import Path
 from datetime import datetime
-from groq import RateLimitError
+from groq import APIConnectionError, APITimeoutError, RateLimitError
 
 from rag_marvel_companion.n0 import n0
 from rag_marvel_companion.n1 import n1
+from rag_marvel_companion.n2 import n2
 
 TEST_SET = Path("eval/test_set.json")
 RESULTS = Path("results/results.csv")
@@ -20,6 +20,9 @@ NIVEAU = sys.argv[1].upper() if len(sys.argv) > 1 else "N0"
 FONCTIONS = {
     "N0": n0,
     "N1": n1,
+    "N2-1": n2,   # 3 essais de l'agent pour le pass^3
+    "N2-2": n2,
+    "N2-3": n2,
 }
 
 if NIVEAU not in FONCTIONS:
@@ -125,7 +128,7 @@ with open(RESULTS, "a", encoding="utf-8", newline="") as fichier:
                 resultat = repondre_niveau(test["question"])
                 break
 
-            except RateLimitError:
+            except (RateLimitError, APIConnectionError, APITimeoutError):
                 print("Limite API atteinte.")
 
                 if tentative < 2:

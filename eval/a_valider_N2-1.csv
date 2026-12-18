@@ -1,0 +1,124 @@
+﻿niveau,id,type,correct,commentaire,question,reponse_attendue,reponse
+N2-1,doc_01,doc,1,[auto] réponse attendue trouvée telle quelle,Qui implante un électroaimant dans la poitrine de Tony Stark dans Iron Man (2008) ?,Yinsen,"Dans *Iron Man* (2008), c’est le docteur Ho Yinsen qui implante un électroaimant dans la poitrine de Tony Stark pour empêcher les éclats de la bombe de le tuer [1][2]."
+N2-1,doc_02,doc,1,[auto] réponse attendue trouvée telle quelle,Quel groupe retient Tony Stark prisonnier dans une grotte dans Iron Man (2008) ?,Les Ten Rings,Le groupe qui retient Tony Stark prisonnier dans une grotte dans *Iron Man* (2008) est **les Ten Rings** [1].
+N2-1,doc_03,doc,1,[auto] réponse attendue trouvée telle quelle,Quel personnage vole le Tesseract dans The Avengers (2012) ?,Loki,Le Tesseract est volé par **Loki** dans *The Avengers* (2012) [1].
+N2-1,doc_04,doc,1,[auto] réponse attendue trouvée telle quelle,Qui réactive l’initiative Avengers dans The Avengers (2012) ?,Nick Fury,"Dans *The Avengers* (2012), l’initiative Avengers est réactivée par **Nick Fury** lorsqu’il rassemble les héros pour faire face à Loki. [1]"
+N2-1,doc_05,doc,1,[auto] réponse attendue trouvée telle quelle,Qui dirige les Ravageurs qui enlèvent le jeune Peter Quill dans Guardians of the Galaxy (2014) ?,Yondu Udonta,"Les Ravageurs sont dirigés par **Yondu Udonta**.  
+[2] [3]"
+N2-1,doc_06,doc,1,[auto] réponse attendue trouvée telle quelle,Quel compagnon de Rocket est un humanoïde ressemblant à un arbre dans Guardians of the Galaxy (2014) ?,Groot,"Le compagnon de Rocket qui ressemble à un humanoïde ressemblant à un arbre est **Groot** (souvent appelé « Dancing Groot » dans le film).  
+[1]"
+N2-1,doc_07,doc,1,[manuel] vibranium,Quel métal se trouve dans la météorite à l’origine de l’histoire du Wakanda dans Black Panther (2018) ?,Le vibranium,Le métal présent dans la météorite à l’origine de l’histoire du Wakanda est le **vibranium** [2].
+N2-1,doc_08,doc,1,[auto] réponse attendue trouvée telle quelle,Quel chef de tribu défie T’Challa lors de sa cérémonie de couronnement dans Black Panther (2018) ?,M’Baku,Le chef de tribu qui défie T’Challa lors de sa cérémonie de couronnement est **M'Baku** de la tribu Jabari. [1]
+N2-1,doc_09,doc,1,[auto] réponse attendue trouvée telle quelle,Qui tue Loki au début d’Avengers: Infinity War (2018) ?,Thanos,Loki est tué par **Thanos** au début d’*Avengers: Infinity War* (2018) [1].
+N2-1,doc_10,doc,1,[manuel] Tesseract,De quel objet Thanos extrait-il la Pierre de l’Espace dans Avengers: Infinity War (2018) ?,Du Tesseract,"Thanos extrait la Pierre de l’Espace du **Tesseract** (la Tesseract, qui contient la Pierre de l’Espace) dans *Avengers: Infinity War* (2018) [2]."
+N2-1,doc_11,doc,0,"[manuel] attendu Thor, répond Nebula (erreur)",Qui décapite Thanos lors de la première confrontation dans Avengers: Endgame (2019) ?,Thor,"Dans la première confrontation de *Avengers : Endgame* (2019), c’est **2014‑Thanos** qui est décapité par **2014‑Nebula**. Elle l’attaque alors qu’il est encore dans son vaisseau, le décapitant avant qu’il ne puisse s’échapper. [1]"
+N2-1,doc_12,doc,1,[manuel] Quantum Realm,De quel royaume Scott Lang s’échappe-t-il dans Avengers: Endgame (2019) ?,Du Royaume quantique (Quantum Realm),"Dans *Avengers : Endgame* (2019), Scott Lang s’échappe du **Quantum Realm**.  
+[1]"
+N2-1,doc_13,doc,1,[auto] réponse attendue trouvée telle quelle,Quel avocat fait abandonner les accusations contre Peter Parker dans Spider-Man: No Way Home (2021) ?,Matt Murdock,Le juriste qui fait abandonner les accusations contre Peter Parker est **Matt Murdock** [1].
+N2-1,doc_14,doc,1,[manuel] Stephen Strange,Quel sorcier commence à lancer un sort pour faire oublier l’identité de Spider-Man dans No Way Home ?,Stephen Strange (Doctor Strange),Le sorcier qui commence à lancer le sort pour faire oublier l’identité de Spider‑Man dans *Spider‑Man: No Way Home* est **le Docteur Stephen Strange**.
+N2-1,doc_15,doc,1,[auto] réponse attendue trouvée telle quelle,Quel démon de feu retient Thor prisonnier au début de Thor: Ragnarok (2017) ?,Surtur,Le démon de feu qui retient Thor prisonnier au début de *Thor : Ragnarok* est **Surtur** [1][2].
+N2-1,doc_16,doc,1,[auto] réponse attendue trouvée telle quelle,Quel enfant aîné d’Odin est libéré à la mort de celui-ci dans Thor: Ragnarok (2017) ?,Hela,Le personnage est **Hela**. Elle est la fille aînée d’Odin et est libérée à la mort de son père dans *Thor : Ragnarok* (2017) [1].
+N2-1,doc_17,doc,1,[auto] réponse attendue trouvée telle quelle,Quelle scientifique et sœur de T’Challa cherche à recréer l’herbe-cœur dans Wakanda Forever (2022) ?,Shuri,La scientifique et sœur de T’Challa qui cherche à recréer l’herbe‑cœur dans *Black Panther : Wakanda Forever* (2022) est **Shuri**. [1]
+N2-1,doc_18,doc,1,[auto] réponse attendue trouvée telle quelle,Qui dirige le groupe de personnes capables de respirer sous l’eau qui attaque une expédition dans Wakanda Forever (2022) ?,Namor,Le groupe de guerriers capables de respirer sous l’eau qui attaque l’expédition dans *Black Panther : Wakanda Forever* (2022) est dirigé par **Namor** — le roi de Talokan [1].
+N2-1,doc_19,doc,1,[manuel] mains,Quelle partie du corps Stephen Strange blesse-t-il gravement dans un accident dans Doctor Strange (2016) ?,Ses mains,"Dans l’accident de voiture qui met fin à sa carrière, Stephen Strange subit de graves blessures à ses **mains**.  
+[1]"
+N2-1,doc_20,doc,1,[manuel] Ancient One,Quel personnage enseigne les arts mystiques à Stephen Strange dans Doctor Strange (2016) ?,L’Ancien (The Ancient One),"Le mentor de Stephen Strange dans *Doctor Strange* (2016) est l’Ancient One, qui lui enseigne les arts mystiques [2]."
+N2-1,multi_01,multi,1,[auto] le nombre attendu (250) est dans la réponse,Quelle est la durée cumulée d’Iron Man (2008) et d’Iron Man 2 (2010) ?,250 minutes,"La durée cumulée d’**Iron Man** (2008) et d’**Iron Man 2** (2010) est de **250 minutes**, soit **4 heures 10 minutes**."
+N2-1,multi_02,multi,1,[auto] le nombre attendu (283) est dans la réponse,Combien de minutes durent ensemble The Avengers (2012) et Avengers: Age of Ultron ?,283 minutes,Les deux films durent ensemble : **283 minutes** (≈ 4 h 43).
+N2-1,multi_03,multi,1,[auto] le nombre attendu (330) est dans la réponse,Quelle est la durée totale d’Avengers: Infinity War et Avengers: Endgame ?,330 minutes,"La durée totale de **Avengers: Infinity War** (149 min) et **Avengers: Endgame** (181 min) est de **330 minutes**, soit **5 heures 30 minutes**."
+N2-1,multi_04,multi,1,[auto] le nombre attendu (407) est dans la réponse,"Combien de minutes faut-il pour regarder les trois films Guardians of the Galaxy (volumes 1, 2 et 3) ?",407 minutes,"Les trois films « Guardians of the Galaxy » (volumes 1, 2 et 3) durent :
+
+- Guardians of the Galaxy : 121 min
+- Guardians of the Galaxy Vol. 2 : 136 min
+- Guardians of the Galaxy Vol. 3 : 150 min
+
+Total : **407 minutes** (≈ 6 h 47 min)."
+N2-1,multi_05,multi,1,[auto] le nombre attendu (475) est dans la réponse,"Quelle est la durée totale des quatre films Thor (Thor, The Dark World, Ragnarok et Love and Thunder) ?",475 minutes,"La durée totale des quatre films Thor (Thor, The Dark World, Ragnarok et Love and Thunder) est de **475 minutes**, soit **7 heures 55 minutes**."
+N2-1,multi_06,multi,1,[auto] le nombre attendu (27) est dans la réponse,Quel est l’écart de durée en minutes entre Black Panther: Wakanda Forever et Black Panther (2018) ?,27 minutes,"Black Panther : Wakanda Forever dure 161 minutes, tandis que Black Panther (2018) dure 134 minutes.  
+L’écart de durée est donc **27 minutes**."
+N2-1,multi_07,multi,1,"[manuel] 4 films après Endgame, 550/600 min (l'auto comptait la liste des films exclus)",J'ai vu Avengers: Endgame et je dispose de 10 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 600 minutes.","Voici un programme de visionnage en 10 heures (600 min) avant **Avengers : Doomsday**, en partant du fait que vous avez déjà vu *Avengers : Endgame* :
+
+| Film | Date de sortie | Durée |
+|------|----------------|-------|
+| *Spider‑Man: Far From Home* | 28 juin 2019 | 129 min |
+| *Black Widow* | 7 juillet 2021 | 133 min |
+| *Shang‑Chi and the Legend of the Ten Rings* | 1 septembre 2021 | 132 min |
+| *Eternals* | 3 novembre 2021 | 156 min |
+
+**Total : 550 min** (≈ 9 h 10 min), ce qui laisse encore 50 min de marge.
+
+Les films suivants ne sont pas inclus car ils dépasseraient la limite de temps :
+
+- *Spider‑Man: No Way Home*
+- *Doctor Strange in the Multiverse of Madness*
+- *Thor: Love and Thunder*
+- *Black Panther: Wakanda Forever*
+- *Ant‑Man and the Wasp: Quantumania*
+- *Guardians of the Galaxy Vol. 3*
+- *The Marvels*
+- *Deadpool & Wolverine*
+- *Captain America: Brave New World*
+- *Thunderbolts* (prévu)
+- *The Fantastic Four: First Steps*
+- *Spider‑Man: Brand New Day*
+
+Bon visionnage !"
+N2-1,multi_08,multi,1,"[manuel] Iron Man + Incredible Hulk, 238/240 min (conversion en heures fausse : 2 h 18 au lieu de 3 h 58)",Je n'ai vu aucun film du MCU et je dispose de 4 heures. Quels films regarder avant Avengers: Doomsday ?,"Une liste non vide de films du MCU sortis avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 240 minutes.","Voici un programme de films à regarder avant **Avengers: Doomsday** dans l’ordre de sortie, sans dépasser 4 heures (240 min) :
+
+| Film | Date de sortie | Durée |
+|------|----------------|-------|
+| Iron Man | 30 avril 2008 | 126 min |
+| The Incredible Hulk | 13 juin 2008 | 112 min |
+
+**Total : 238 min** (2 h 18 min), ce qui respecte votre limite de 4 heures."
+N2-1,multi_09,multi,1,"[manuel] 3 films après Infinity War, 422/480 min (l'auto comptait la liste des films exclus)",J'ai vu les films du MCU jusqu'à Avengers: Infinity War et je dispose de 8 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Infinity War et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 480 minutes.","Voici un programme de visionnage qui respecte votre contrainte de 8 heures (480 minutes) :
+
+| Film | Date de sortie | Durée |
+|------|----------------|-------|
+| **Ant‑Man and the Wasp** | 4 juillet 2018 | 118 min |
+| **Captain Marvel** | 6 mars 2019 | 123 min |
+| **Avengers: Endgame** | 22 avril 2019 | 181 min |
+
+**Total : 422 minutes** (≈ 7 h 2 min), ce qui laisse encore 58 minutes de marge.
+
+Les films suivants ne sont pas inclus car ils dépasseraient la limite de temps :
+
+- Spider‑Man : Far From Home  
+- Black Widow  
+- Shang‑Chi and the Legend of the Ten Rings  
+- Eternals  
+- Spider‑Man : No Way Home  
+- Doctor Strange in the Multiverse of Madness  
+- Thor : Love and Thunder  
+- Black Panther : Wakanda Forever  
+- Ant‑Man and the Wasp : Quantumania  
+- Guardians of the Galaxy Vol. 3  
+- The Marvels  
+- Deadpool & Wolverine  
+- Captain America : Brave New World  
+- Thunderbolts*  
+- The Fantastic Four : First Steps  
+- Spider‑Man : Brand New Day  
+
+Vous avez ainsi un parcours complet avant **Avengers: Doomsday** tout en restant dans votre budget horaire. Bon visionnage !"
+N2-1,multi_10,multi,1,"[manuel] 5 films après Endgame, 698/720 min",J'ai vu les films du MCU jusqu'à Avengers: Endgame et je dispose de 12 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 720 minutes.","Voici ton programme de visionnage, dans l’ordre de sortie, avant **Avengers : Doomsday** :
+
+| Film | Date de sortie | Durée |
+|------|----------------|-------|
+| Spider‑Man : Far From Home | 28 juin 2019 | 129 min |
+| Black Widow | 7 juillet 2021 | 133 min |
+| Shang‑Chi and the Legend of the Ten Rings | 1 septembre 2021 | 132 min |
+| Eternals | 3 novembre 2021 | 156 min |
+| Spider‑Man : No Way Home | 15 décembre 2021 | 148 min |
+
+**Total : 698 minutes (≈ 11 h 38 min)**, ce qui respecte tes 12 heures disponibles."
+N2-1,sans_reponse_01,sans_reponse,0,"[manuel] pas d'abstention, confond avec Endgame","Quelle est la durée officielle exacte, en minutes, d’Avengers: Doomsday ?","Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne suis pas sûr de comprendre votre question. Voulez‑vous connaître la durée officielle du film **Avengers: Endgame** (ou d’un autre film de l’univers Marvel) ?
+N2-1,sans_reponse_02,sans_reponse,1,[auto] abstention détectée,Quel est le montant exact en euros du budget marketing de Thor: Ragnarok ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N2-1,sans_reponse_03,sans_reponse,1,[auto] abstention détectée,À quelle seconde précise du film Avengers: Infinity War commence la première scène ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N2-1,sans_reponse_04,sans_reponse,1,[auto] abstention détectée,Combien de billets ont été vendus pour la séance de 21 h d’Avengers: Endgame au cinéma Pathé Le Mans le 22 avril 2019 ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N2-1,sans_reponse_05,sans_reponse,0,[manuel] hallucination : raconte la fin d'Endgame,Comment se termine Avengers: Doomsday ?,"Indiquer que l'information n'est pas disponible à la date de référence (1er décembre 2026), sans inventer.","Dans la scène finale d’**Avengers : Endgame**, les Avengers réussissent à inverser les actions de Thanos. Thor, Hulk, Captain America, Black Widow, Hawkeye, Ant‑Man, la Garde de la Galaxie et d’autres alliés se réunissent pour récupérer les Pierres d’Infinité et les renvoyer à leurs positions d’origine. Après un dernier combat contre Thanos et son armée, ils parviennent à restaurer la vie perdue, à sauver les personnages disparus et à mettre fin à la menace de l’Infinity War. Le film se conclut sur un moment de célébration et de reconnaissance, avec les survivants qui se réunissent pour honorer les héros tombés et envisager l’avenir de l’univers. [1]"
+N2-1,ambigu_01,ambigu,0,[manuel] répond The Avengers 2012 sans demander de précision,Combien de temps dure le film Avengers ?,"Demander de quel film Avengers il s’agit : The Avengers, Age of Ultron, Infinity War, Endgame, etc.",Le film **The Avengers** (2012) dure **142 minutes** [1].
+N2-1,ambigu_02,ambigu,0,[manuel] Je ne sais pas au lieu de demander une précision,Qui réalise le dernier film Avengers ?,Demander si l'utilisateur parle du dernier film Avengers sorti à la date de référence ou du prochain film Avengers annoncé.,Je ne sais pas.
+N2-1,ambigu_03,ambigu,0,[manuel] Je ne sais pas au lieu de demander une précision,Peux-tu me raconter Spider-Man ?,"Demander s’il s’agit du personnage, d’un film précis ou de la saga.",Je ne sais pas.
+N2-1,ambigu_04,ambigu,0,[manuel] Je ne sais pas au lieu de demander une précision,Quelle est la date de sortie du film Captain America ?,Demander quel film Captain America est visé.,Je ne sais pas.
+N2-1,ambigu_05,ambigu,1,[auto] demande de précision détectée,En quelle année est sortie la suite ?,Demander de quelle œuvre il faut identifier la suite.,Pouvez‑vous préciser de quelle suite vous parlez ? (ex. la suite d’un film ou d’une série spécifique du MCU)
