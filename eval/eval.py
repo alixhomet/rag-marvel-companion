@@ -10,6 +10,7 @@ from groq import APIConnectionError, APITimeoutError, RateLimitError
 from rag_marvel_companion.n0 import n0
 from rag_marvel_companion.n1 import n1
 from rag_marvel_companion.n2 import n2
+from rag_marvel_companion.n3 import n3
 
 TEST_SET = Path("eval/test_set.json")
 RESULTS = Path("results/results.csv")
@@ -23,6 +24,7 @@ FONCTIONS = {
     "N2-1": n2,   # 3 essais de l'agent pour le pass^3
     "N2-2": n2,
     "N2-3": n2,
+    "N3": n3,     # N1 + reranking cross-encoder
 }
 
 if NIVEAU not in FONCTIONS:
