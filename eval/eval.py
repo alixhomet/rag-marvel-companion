@@ -24,7 +24,9 @@ FONCTIONS = {
     "N2-1": n2,   # 3 essais de l'agent pour le pass^3
     "N2-2": n2,
     "N2-3": n2,
-    "N3": n3,     # N1 + reranking cross-encoder
+    "N3-1": n3,   # N1 + reranking cross-encoder, 3 essais pour le pass^3
+    "N3-2": n3,
+    "N3-3": n3,
 }
 
 if NIVEAU not in FONCTIONS:

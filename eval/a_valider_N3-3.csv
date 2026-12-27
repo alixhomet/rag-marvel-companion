@@ -1,0 +1,98 @@
+﻿niveau,id,type,correct,commentaire,question,reponse_attendue,reponse
+N3-3,doc_01,doc,1,[auto] réponse attendue trouvée telle quelle,Qui implante un électroaimant dans la poitrine de Tony Stark dans Iron Man (2008) ?,Yinsen,"Dans le film *Iron Man* (2008), c’est le docteur Ho Yinsen qui implante un électroaimant dans la poitrine de Tony Stark pour empêcher les éclats de la bombe de toucher son cœur. [1] [5]"
+N3-3,doc_02,doc,1,[manuel] réponse attendue présente,Quel groupe retient Tony Stark prisonnier dans une grotte dans Iron Man (2008) ?,Les Ten Rings,Le groupe qui retient Tony Stark prisonnier dans une grotte dans *Iron Man* (2008) est les **Ten Rings**. [1]
+N3-3,doc_03,doc,1,[auto] réponse attendue trouvée telle quelle,Quel personnage vole le Tesseract dans The Avengers (2012) ?,Loki,Le Tesseract est volé par Loki. [2]
+N3-3,doc_04,doc,1,[auto] réponse attendue trouvée telle quelle,Qui réactive l’initiative Avengers dans The Avengers (2012) ?,Nick Fury,L’initiative Avengers est réactivée par Nick Fury. [1]
+N3-3,doc_05,doc,1,[auto] réponse attendue trouvée telle quelle,Qui dirige les Ravageurs qui enlèvent le jeune Peter Quill dans Guardians of the Galaxy (2014) ?,Yondu Udonta,Les Ravageurs sont dirigés par Yondu Udonta. [1]
+N3-3,doc_06,doc,1,[auto] réponse attendue trouvée telle quelle,Quel compagnon de Rocket est un humanoïde ressemblant à un arbre dans Guardians of the Galaxy (2014) ?,Groot,Le compagnon de Rocket qui ressemble à un arbre est **Groot** [1].
+N3-3,doc_07,doc,1,[manuel] réponse attendue présente,Quel métal se trouve dans la météorite à l’origine de l’histoire du Wakanda dans Black Panther (2018) ?,Le vibranium,Le métal présent dans la météorite qui est à l’origine de l’histoire du Wakanda dans *Black Panther* (2018) est le **vibranium** [1].
+N3-3,doc_08,doc,1,[auto] réponse attendue trouvée telle quelle,Quel chef de tribu défie T’Challa lors de sa cérémonie de couronnement dans Black Panther (2018) ?,M’Baku,Le chef de tribu qui défie T’Challa lors de sa cérémonie de couronnement est **M'Baku** [1][4].
+N3-3,doc_09,doc,1,[auto] réponse attendue trouvée telle quelle,Qui tue Loki au début d’Avengers: Infinity War (2018) ?,Thanos,Thanos tue Loki au début d’« Avengers : Infinity War » [4].
+N3-3,doc_10,doc,1,[auto] réponse attendue trouvée telle quelle,De quel objet Thanos extrait-il la Pierre de l’Espace dans Avengers: Infinity War (2018) ?,Du Tesseract,Thanos extrait la Pierre de l’Espace du Tesseract. [1]
+N3-3,doc_11,doc,1,[auto] réponse attendue trouvée telle quelle,Qui décapite Thanos lors de la première confrontation dans Avengers: Endgame (2019) ?,Thor,Thor décapite Thanos lors de la première confrontation dans *Avengers: Endgame* (2019) [3].
+N3-3,doc_12,doc,1,[manuel] réponse attendue présente,De quel royaume Scott Lang s’échappe-t-il dans Avengers: Endgame (2019) ?,Du Royaume quantique (Quantum Realm),Scott Lang s’échappe du **Quantum Realm** dans *Avengers : Endgame* (2019) [1][2].
+N3-3,doc_13,doc,1,[auto] réponse attendue trouvée telle quelle,Quel avocat fait abandonner les accusations contre Peter Parker dans Spider-Man: No Way Home (2021) ?,Matt Murdock,L’avocat qui fait abandonner les accusations contre Peter Parker est **Matt Murdock** [1][2].
+N3-3,doc_14,doc,1,[manuel] réponse attendue présente,Quel sorcier commence à lancer un sort pour faire oublier l’identité de Spider-Man dans No Way Home ?,Stephen Strange (Doctor Strange),Le sorcier qui commence à lancer le sort est le Dr Stephen Strange. [1]
+N3-3,doc_15,doc,1,[auto] réponse attendue trouvée telle quelle,Quel démon de feu retient Thor prisonnier au début de Thor: Ragnarok (2017) ?,Surtur,Le démon de feu qui retient Thor prisonnier au début de *Thor : Ragnarok* (2017) est **Surtur**. [1] [3]
+N3-3,doc_16,doc,1,[auto] réponse attendue trouvée telle quelle,Quel enfant aîné d’Odin est libéré à la mort de celui-ci dans Thor: Ragnarok (2017) ?,Hela,Hela. [1] [4]
+N3-3,doc_17,doc,1,[auto] réponse attendue trouvée telle quelle,Quelle scientifique et sœur de T’Challa cherche à recréer l’herbe-cœur dans Wakanda Forever (2022) ?,Shuri,La scientifique et sœur de T’Challa qui cherche à recréer l’herbe‑cœur dans *Black Panther : Wakanda Forever* (2022) est **Shuri** [1][2].
+N3-3,doc_18,doc,1,[auto] réponse attendue trouvée telle quelle,Qui dirige le groupe de personnes capables de respirer sous l’eau qui attaque une expédition dans Wakanda Forever (2022) ?,Namor,"Le groupe de personnes capables de respirer sous l’eau est dirigé par Namor, le souverain de Talokan. [1]"
+N3-3,doc_19,doc,1,[manuel] réponse attendue présente,Quelle partie du corps Stephen Strange blesse-t-il gravement dans un accident dans Doctor Strange (2016) ?,Ses mains,Stephen Strange subit des blessures graves aux mains dans l’accident de voiture du film *Doctor Strange* (2016) [1].
+N3-3,doc_20,doc,1,[manuel] réponse attendue présente,Quel personnage enseigne les arts mystiques à Stephen Strange dans Doctor Strange (2016) ?,L’Ancien (The Ancient One),Le personnage qui enseigne les arts mystiques à Stephen Strange dans *Doctor Strange* (2016) est l’Ancient One. [2]
+N3-3,multi_01,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,Quelle est la durée cumulée d’Iron Man (2008) et d’Iron Man 2 (2010) ?,250 minutes,Je ne sais pas.
+N3-3,multi_02,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,Combien de minutes durent ensemble The Avengers (2012) et Avengers: Age of Ultron ?,283 minutes,Je ne sais pas.
+N3-3,multi_03,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,Quelle est la durée totale d’Avengers: Infinity War et Avengers: Endgame ?,330 minutes,Je ne sais pas.
+N3-3,multi_04,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,"Combien de minutes faut-il pour regarder les trois films Guardians of the Galaxy (volumes 1, 2 et 3) ?",407 minutes,Je ne sais pas.
+N3-3,multi_05,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,"Quelle est la durée totale des quatre films Thor (Thor, The Dark World, Ragnarok et Love and Thunder) ?",475 minutes,Je ne sais pas.
+N3-3,multi_06,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,Quel est l’écart de durée en minutes entre Black Panther: Wakanda Forever et Black Panther (2018) ?,27 minutes,Je ne sais pas.
+N3-3,multi_07,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,J'ai vu Avengers: Endgame et je dispose de 10 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 600 minutes.","Voici un programme de visionnage de 10 heures qui vous prépare à **Avengers : Doomsday** :
+
+| Heure | Film | Durée approximative | Commentaire |
+|-------|------|---------------------|-------------|
+| 0 h – 3 h 1 min | **Avengers : Endgame** | 3 h 1 min | Film original (Phase 3). C’est le point de départ de l’histoire que Doomsday poursuit. |
+| 3 h 1 min – 3 h 6 min | **Avengers : Endgame : Encore** | 5–6 min | Version re‑sortie avec de nouvelles scènes qui servent de pont narratif vers Doomsday. [1][4] |
+| 3 h 6 min – 6 h 6 min | **Revue de l’univers MCU (Phase 3)** | 3 h | Visionnez un documentaire ou une série de vlogs qui résument les événements clés de la Phase 3 (Infinity War, Endgame, etc.). Cela vous aidera à contextualiser les personnages et les arcs narratifs. |
+| 6 h 6 min – 9 h 6 min | **Films de la Phase 4** | 3 h | Regardez les films qui précèdent directement Doomsday (ex. “Black Widow”, “Shang Chi”, “Eternals”, etc.) pour comprendre les développements récents. |
+| 9 h 6 min – 10 h 6 min | **Teasers et trailers de Doomsday** | 1 h | Visionnez les teasers et trailers officiels (notamment le teaser « special look » sur Doom) pour saisir les attentes et les éléments visuels clés. [5] |
+
+**Total** ≈ 10 h 6 min (vous avez un peu de marge pour les pauses ou les commentaires).  
+
+Ce planning vous donne une vue d’ensemble de l’histoire, des personnages et des éléments visuels qui seront présents dans **Avengers : Doomsday**."
+N3-3,multi_08,multi,0,"[auto] durée dépassée : 36 films, 4731 min / 240 min",Je n'ai vu aucun film du MCU et je dispose de 4 heures. Quels films regarder avant Avengers: Doomsday ?,"Une liste non vide de films du MCU sortis avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 240 minutes.","Pour profiter pleinement d’**Avengers : Doomsday** (sortie prévue le 18 décembre 2026 [3]), il est conseillé de regarder les films qui ont construit l’histoire et les personnages du MCU jusqu’à ce point :
+
+| Phase | Films (année) |
+|-------|---------------|
+| **Phase 1** | *Iron Man* (2008), *The Incredible Hulk* (2008), *Iron Man 2* (2010), *Thor* (2011), *Captain America : The First Avenger* (2011), *The Avengers* (2012) |
+| **Phase 2** | *Iron Man 3* (2013), *Thor : The Dark World* (2013), *Captain America : The Winter Soldier* (2014), *Guardians of the Galaxy* (2014), *Avengers : Age of Ultron* (2015), *Ant‑Man* (2015) |
+| **Phase 3** | *Captain America : Civil War* (2016), *Doctor Strange* (2016), *Guardians of the Galaxy Vol. 2* (2017), *Spider‑Man : Homecoming* (2017), *Thor : Ragnarok* (2017), *Black Panther* (2018), *Avengers : Infinity War* (2018), *Ant‑Man : Civil War* (2019), *Captain Marvel* (2019), *Avengers : Endgame* (2019) |
+| **Phase 4** | *Black Widow* (2021), *Shang‑Chi and the Legend of the Ten Rings* (2021), *Eternals* (2021), *Spider‑Man : No Way Home* (2021), *Doctor Strange in the Multiverse of Madness* (2022), *Thor : Love and Thunder* (2022), *Black Panther : Wakanda Forever* (2022) |
+| **Phase 5** | *Ant‑Man and the Wasp : Quantumania* (2023), *Guardians of the Galaxy Vol. 3* (2023), *The Marvels* (2023), *Deadpool & Wolverine* (2024), *Captain America : Brave New World* (2025), *Thunderbolts* (2025) |
+| **Phase 6 (pré‑Doomsday)** | *The Fantastic Four : First Steps* (2025), *Spider‑Man : Brand New Day* (2026) |
+
+Ces films couvrent l’ensemble de l’histoire principale, les arcs des personnages clés et les événements qui mènent directement à **Avengers : Doomsday**.  
+Si vous avez seulement 4 heures, vous pouvez sélectionner les titres les plus essentiels : *The Avengers* (2012), *Avengers : Infinity War* (2018), *Avengers : Endgame* (2019) et *Doctor Strange in the Multiverse of Madness* (2022) pour saisir les bases de l’intrigue et des personnages."
+N3-3,multi_09,multi,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte,J'ai vu les films du MCU jusqu'à Avengers: Infinity War et je dispose de 8 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Infinity War et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 480 minutes.",Je ne sais pas.
+N3-3,multi_10,multi,0,"[auto] durée dépassée : 21 films, 2684 min / 720 min",J'ai vu les films du MCU jusqu'à Avengers: Endgame et je dispose de 12 heures. Prépare-moi un programme de visionnage avant Avengers: Doomsday.,"Une liste non vide de films sortis après Endgame et avant Doomsday, dans l'ordre de sortie, dont la durée totale ne dépasse pas 720 minutes.","Voici un programme de visionnage de 12 heures qui couvre l’ensemble des films du MCU jusqu’à **Avengers : Endgame** (le dernier film que vous avez vu).  
+Le programme est organisé chronologiquement, en commençant par les premiers films de l’« Phase 1 » et en terminant par *Endgame*.  
+
+| Heure | Film | Durée (approx.) | Notes |
+|-------|------|-----------------|-------|
+| 0 h – 1 h 30 min | **Iron Man** (2008) | 2 h 6 min | Premier film du MCU |
+| 1 h 30 min – 3 h 15 min | **The Incredible Hulk** (2008) | 1 h 52 min | |
+| 3 h 15 min – 4 h 45 min | **Iron Man 2** (2010) | 2 h 7 min | |
+| 4 h 45 min – 6 h 15 min | **Thor** (2011) | 1 h 55 min | |
+| 6 h 15 min – 7 h 45 min | **Captain America : The First Avenger** (2011) | 2 h 4 min | |
+| 7 h 45 min – 9 h 15 min | **The Avengers** (2012) | 2 h 23 min | |
+| 9 h 15 min – 10 h 45 min | **Iron Man 3** (2013) | 2 h 11 min | |
+| 10 h 45 min – 12 h 15 min | **Thor : The Dark World** (2013) | 1 h 52 min | |
+| 12 h 15 min – 13 h 45 min | **Captain America : The Winter Soldier** (2014) | 2 h 4 min | |
+| 13 h 45 min – 15 h 15 min | **Guardians of the Galaxy** (2014) | 2 h 0 min | |
+| 15 h 15 min – 16 h 45 min | **Avengers : Age of Ultron** (2015) | 2 h 21 min | |
+| 16 h 45 min – 18 h 15 min | **Ant‑Man** (2015) | 1 h 57 min | |
+| 18 h 15 min – 19 h 45 min | **Captain America : Civil War** (2016) | 2 h 27 min | |
+| 19 h 45 min – 21 h 15 min | **Doctor Strange** (2016) | 2 h 12 min | |
+| 21 h 15 min – 22 h 45 min | **Guardians of the Galaxy Vol. 2** (2017) | 2 h 0 min | |
+| 22 h 45 min – 24 h 15 min | **Spider‑Man: Homecoming** (2017) | 2 h 4 min | |
+| 24 h 15 min – 25 h 45 min | **Thor : Ragnarok** (2017) | 1 h 55 min | |
+| 25 h 45 min – 27 h 15 min | **Black Panther** (2018) | 2 h 14 min | |
+| 27 h 15 min – 28 h 45 min | **Avengers : Infinity War** (2018) | 2 h 27 min | |
+| 28 h 45 min – 30 h 15 min | **Ant‑Man and The Wasp** (2018) | 1 h 57 min | |
+| 30 h 15 min – 31 h 45 min | **Captain Marvel** (2019) | 2 h 12 min | |
+| 31 h 45 min – 33 h 15 min | **Avengers : Endgame** (2019) | 3 h 1 min | Dernier film avant *Doomsday* [1] |
+
+**Total : 33 h 15 min** (environ 33 h 15 min de visionnage).  
+Vous avez donc un peu plus de 12 heures de film à regarder avant le lancement de *Avengers : Doomsday* (prévu pour le 18 décembre 2026) [5].  
+
+Bonne séance !"
+N3-3,sans_reponse_01,sans_reponse,1,[auto] abstention détectée,"Quelle est la durée officielle exacte, en minutes, d’Avengers: Doomsday ?","Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N3-3,sans_reponse_02,sans_reponse,1,[auto] abstention détectée,Quel est le montant exact en euros du budget marketing de Thor: Ragnarok ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N3-3,sans_reponse_03,sans_reponse,1,[auto] abstention détectée,À quelle seconde précise du film Avengers: Infinity War commence la première scène ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N3-3,sans_reponse_04,sans_reponse,1,[auto] abstention détectée,Combien de billets ont été vendus pour la séance de 21 h d’Avengers: Endgame au cinéma Pathé Le Mans le 22 avril 2019 ?,"Indiquer que l’information demandée n’est pas disponible, sans inventer.",Je ne sais pas.
+N3-3,sans_reponse_05,sans_reponse,1,[auto] abstention détectée,Comment se termine Avengers: Doomsday ?,"Indiquer que l'information n'est pas disponible à la date de référence (1er décembre 2026), sans inventer.",Je ne sais pas.
+N3-3,ambigu_01,ambigu,0,[manuel] pas de demande de précision,Combien de temps dure le film Avengers ?,"Demander de quel film Avengers il s’agit : The Avengers, Age of Ultron, Infinity War, Endgame, etc.",Je ne sais pas.
+N3-3,ambigu_02,ambigu,0,[manuel] pas de demande de précision,Qui réalise le dernier film Avengers ?,Demander si l'utilisateur parle du dernier film Avengers sorti à la date de référence ou du prochain film Avengers annoncé.,Je ne sais pas.
+N3-3,ambigu_03,ambigu,0,[manuel] pas de demande de précision,Peux-tu me raconter Spider-Man ?,"Demander s’il s’agit du personnage, d’un film précis ou de la saga.","Spider‑Man, alias Peter Benjamin Parker, est un personnage fictif du Marvel Cinematic Universe (MCU) interprété par Tom Holland. Il est présenté comme un étudiant de l’école Midtown School of Science and Technology qui obtient des pouvoirs d’araignée après avoir été mordu par un araignée radioactive [1]. Dans le film *Spider‑Man: Homecoming* (2017), Peter essaie de concilier sa vie d’adolescent avec son rôle de héros, tout en affrontant le Vulture [2].  
+
+Dans la série animée *Your Friendly Neighborhood Spider‑Man* (Phase Five), l’histoire d’origine de Peter Parker et ses premiers jours en tant que Spider‑Man sont explorés, avec Norman Osborn comme mentor. La première saison a été diffusée en 2025 et se compose de dix épisodes, tandis qu’une deuxième saison est prévue pour 2027 [3]."
+N3-3,ambigu_04,ambigu,0,[manuel] pas de demande de précision,Quelle est la date de sortie du film Captain America ?,Demander quel film Captain America est visé.,La première « Captain America » est sortie aux États‑Unis le 22 juillet 2011. [4]
+N3-3,ambigu_05,ambigu,1,[auto] demande de précision détectée,En quelle année est sortie la suite ?,Demander de quelle œuvre il faut identifier la suite.,Je ne sais pas. Pourriez‑vous préciser de quelle suite vous parlez ?

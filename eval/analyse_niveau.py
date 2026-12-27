@@ -53,7 +53,8 @@ def longueur_titre(film):
     return len(film["titre"])
 
 
-MOTS_EXCLUSION = ["ne sont pas inclus", "non inclus", "pas inclus", "depasseraient", "exclus"]
+MOTS_EXCLUSION = ["ne sont pas inclus", "non inclus", "pas inclus", "depasseraient", "exclus",
+                  "ne rentrent pas"]
 
 
 def films_cites(reponse, films, question=""):
