@@ -57,6 +57,14 @@ Les embeddings (`intfloat/multilingual-e5-small`) sont calculés automatiquement
 
 ## 3. Essayer chaque niveau
 
+Discussion en direct (taper `q` pour quitter) :
+
+```bash
+uv run src/rag_marvel_companion/chat.py N2   # ou N0, N1, N3
+```
+
+Exemples fixes par niveau :
+
 ```bash
 uv run src/rag_marvel_companion/n0.py
 uv run src/rag_marvel_companion/n1.py
