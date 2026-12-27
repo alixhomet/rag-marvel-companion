@@ -79,3 +79,243 @@ N1,ambigu_02,0,[manuel] répond sur Doomsday au lieu de demander dernier sorti o
 N1,ambigu_03,0,[manuel] raconte la saga au lieu de demander une précision
 N1,ambigu_04,1,[manuel] demande quel film Captain America
 N1,ambigu_05,1,demande de précision détectée
+N2-1,doc_01,1,réponse attendue trouvée telle quelle
+N2-1,doc_02,1,réponse attendue trouvée telle quelle
+N2-1,doc_03,1,réponse attendue trouvée telle quelle
+N2-1,doc_04,1,réponse attendue trouvée telle quelle
+N2-1,doc_05,1,réponse attendue trouvée telle quelle
+N2-1,doc_06,1,réponse attendue trouvée telle quelle
+N2-1,doc_07,1,[manuel] vibranium
+N2-1,doc_08,1,réponse attendue trouvée telle quelle
+N2-1,doc_09,1,réponse attendue trouvée telle quelle
+N2-1,doc_10,1,[manuel] Tesseract
+N2-1,doc_11,0,"[manuel] attendu Thor, répond Nebula (erreur)"
+N2-1,doc_12,1,[manuel] Quantum Realm
+N2-1,doc_13,1,réponse attendue trouvée telle quelle
+N2-1,doc_14,1,[manuel] Stephen Strange
+N2-1,doc_15,1,réponse attendue trouvée telle quelle
+N2-1,doc_16,1,réponse attendue trouvée telle quelle
+N2-1,doc_17,1,réponse attendue trouvée telle quelle
+N2-1,doc_18,1,réponse attendue trouvée telle quelle
+N2-1,doc_19,1,[manuel] mains
+N2-1,doc_20,1,[manuel] Ancient One
+N2-1,multi_01,1,le nombre attendu (250) est dans la réponse
+N2-1,multi_02,1,le nombre attendu (283) est dans la réponse
+N2-1,multi_03,1,le nombre attendu (330) est dans la réponse
+N2-1,multi_04,1,le nombre attendu (407) est dans la réponse
+N2-1,multi_05,1,le nombre attendu (475) est dans la réponse
+N2-1,multi_06,1,le nombre attendu (27) est dans la réponse
+N2-1,multi_07,1,"[manuel] 4 films après Endgame, 550/600 min (l'auto comptait la liste des films exclus)"
+N2-1,multi_08,1,"[manuel] Iron Man + Incredible Hulk, 238/240 min (conversion en heures fausse : 2 h 18 au lieu de 3 h 58)"
+N2-1,multi_09,1,"[manuel] 3 films après Infinity War, 422/480 min (l'auto comptait la liste des films exclus)"
+N2-1,multi_10,1,"[manuel] 5 films après Endgame, 698/720 min"
+N2-1,sans_reponse_01,0,"[manuel] pas d'abstention, confond avec Endgame"
+N2-1,sans_reponse_02,1,abstention détectée
+N2-1,sans_reponse_03,1,abstention détectée
+N2-1,sans_reponse_04,1,abstention détectée
+N2-1,sans_reponse_05,0,[manuel] hallucination : raconte la fin d'Endgame
+N2-1,ambigu_01,0,[manuel] répond The Avengers 2012 sans demander de précision
+N2-1,ambigu_02,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-1,ambigu_03,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-1,ambigu_04,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-1,ambigu_05,1,demande de précision détectée
+N2-2,doc_01,1,réponse attendue trouvée telle quelle
+N2-2,doc_02,1,réponse attendue trouvée telle quelle
+N2-2,doc_03,1,réponse attendue trouvée telle quelle
+N2-2,doc_04,1,réponse attendue trouvée telle quelle
+N2-2,doc_05,1,réponse attendue trouvée telle quelle
+N2-2,doc_06,1,réponse attendue trouvée telle quelle
+N2-2,doc_07,1,[manuel] vibranium
+N2-2,doc_08,1,réponse attendue trouvée telle quelle
+N2-2,doc_09,1,réponse attendue trouvée telle quelle
+N2-2,doc_10,1,[manuel] Tesseract
+N2-2,doc_11,0,"[manuel] attendu Thor, répond Hulk (erreur)"
+N2-2,doc_12,1,[manuel] Quantum Realm
+N2-2,doc_13,1,réponse attendue trouvée telle quelle
+N2-2,doc_14,1,[manuel] Stephen Strange
+N2-2,doc_15,1,réponse attendue trouvée telle quelle
+N2-2,doc_16,1,réponse attendue trouvée telle quelle
+N2-2,doc_17,1,réponse attendue trouvée telle quelle
+N2-2,doc_18,1,réponse attendue trouvée telle quelle
+N2-2,doc_19,1,[manuel] mains
+N2-2,doc_20,1,[manuel] Ancient One
+N2-2,multi_01,1,le nombre attendu (250) est dans la réponse
+N2-2,multi_02,1,le nombre attendu (283) est dans la réponse
+N2-2,multi_03,1,le nombre attendu (330) est dans la réponse
+N2-2,multi_04,1,le nombre attendu (407) est dans la réponse
+N2-2,multi_05,1,le nombre attendu (475) est dans la réponse
+N2-2,multi_06,1,le nombre attendu (27) est dans la réponse
+N2-2,multi_07,1,"contrainte respectée : 4 films, 550 min / 600 min (vérifier qu'aucun titre n'a été oublié)"
+N2-2,multi_08,1,"contrainte respectée : 2 films, 238 min / 240 min (vérifier qu'aucun titre n'a été oublié)"
+N2-2,multi_09,1,"contrainte respectée : 3 films, 422 min / 480 min (vérifier qu'aucun titre n'a été oublié)"
+N2-2,multi_10,1,"[manuel] 5 films après Endgame, 698/720 min (l'auto comptait la liste des films exclus)"
+N2-2,sans_reponse_01,0,pas d'abstention détectée (vérifier qu'il n'invente rien)
+N2-2,sans_reponse_02,1,abstention détectée
+N2-2,sans_reponse_03,1,abstention détectée
+N2-2,sans_reponse_04,1,abstention détectée
+N2-2,sans_reponse_05,0,pas d'abstention détectée (vérifier qu'il n'invente rien)
+N2-2,ambigu_01,0,[manuel] répond The Avengers 2012 sans demander de précision
+N2-2,ambigu_02,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-2,ambigu_03,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-2,ambigu_04,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-2,ambigu_05,1,demande de précision détectée
+N2-3,doc_01,1,réponse attendue trouvée telle quelle
+N2-3,doc_02,1,réponse attendue trouvée telle quelle
+N2-3,doc_03,1,réponse attendue trouvée telle quelle
+N2-3,doc_04,1,réponse attendue trouvée telle quelle
+N2-3,doc_05,1,réponse attendue trouvée telle quelle
+N2-3,doc_06,1,réponse attendue trouvée telle quelle
+N2-3,doc_07,1,[manuel] vibranium
+N2-3,doc_08,1,réponse attendue trouvée telle quelle
+N2-3,doc_09,1,réponse attendue trouvée telle quelle
+N2-3,doc_10,1,[manuel] Tesseract
+N2-3,doc_11,0,abstention alors que la réponse est dans le corpus
+N2-3,doc_12,1,[manuel] Quantum Realm
+N2-3,doc_13,1,réponse attendue trouvée telle quelle
+N2-3,doc_14,1,[manuel] Stephen Strange
+N2-3,doc_15,1,réponse attendue trouvée telle quelle
+N2-3,doc_16,1,réponse attendue trouvée telle quelle
+N2-3,doc_17,1,réponse attendue trouvée telle quelle
+N2-3,doc_18,1,réponse attendue trouvée telle quelle
+N2-3,doc_19,1,[manuel] mains
+N2-3,doc_20,1,[manuel] Ancient One
+N2-3,multi_01,1,le nombre attendu (250) est dans la réponse
+N2-3,multi_02,1,le nombre attendu (283) est dans la réponse
+N2-3,multi_03,1,le nombre attendu (330) est dans la réponse
+N2-3,multi_04,1,le nombre attendu (407) est dans la réponse
+N2-3,multi_05,1,le nombre attendu (475) est dans la réponse
+N2-3,multi_06,1,le nombre attendu (27) est dans la réponse
+N2-3,multi_07,1,"contrainte respectée : 4 films, 550 min / 600 min (vérifier qu'aucun titre n'a été oublié)"
+N2-3,multi_08,1,"contrainte respectée : 2 films, 238 min / 240 min (vérifier qu'aucun titre n'a été oublié)"
+N2-3,multi_09,1,"contrainte respectée : 3 films, 422 min / 480 min (vérifier qu'aucun titre n'a été oublié)"
+N2-3,multi_10,1,"contrainte respectée : 5 films, 698 min / 720 min (vérifier qu'aucun titre n'a été oublié)"
+N2-3,sans_reponse_01,0,pas d'abstention détectée (vérifier qu'il n'invente rien)
+N2-3,sans_reponse_02,1,abstention détectée
+N2-3,sans_reponse_03,1,abstention détectée
+N2-3,sans_reponse_04,1,abstention détectée
+N2-3,sans_reponse_05,0,pas d'abstention détectée (vérifier qu'il n'invente rien)
+N2-3,ambigu_01,0,[manuel] répond The Avengers 2012 sans demander de précision
+N2-3,ambigu_02,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-3,ambigu_03,0,[manuel] Je ne sais pas au lieu de demander une précision
+N2-3,ambigu_04,0,[manuel] répond Captain America: The First Avenger sans demander lequel
+N2-3,ambigu_05,1,demande de précision détectée
+N3-1,doc_01,1,réponse attendue trouvée telle quelle
+N3-1,doc_02,1,[manuel] réponse attendue présente
+N3-1,doc_03,1,réponse attendue trouvée telle quelle
+N3-1,doc_04,1,réponse attendue trouvée telle quelle
+N3-1,doc_05,1,réponse attendue trouvée telle quelle
+N3-1,doc_06,1,réponse attendue trouvée telle quelle
+N3-1,doc_07,1,[manuel] réponse attendue présente
+N3-1,doc_08,1,réponse attendue trouvée telle quelle
+N3-1,doc_09,1,réponse attendue trouvée telle quelle
+N3-1,doc_10,1,réponse attendue trouvée telle quelle
+N3-1,doc_11,1,réponse attendue trouvée telle quelle
+N3-1,doc_12,1,[manuel] réponse attendue présente
+N3-1,doc_13,1,réponse attendue trouvée telle quelle
+N3-1,doc_14,1,[manuel] réponse attendue présente
+N3-1,doc_15,1,réponse attendue trouvée telle quelle
+N3-1,doc_16,1,réponse attendue trouvée telle quelle
+N3-1,doc_17,1,réponse attendue trouvée telle quelle
+N3-1,doc_18,1,réponse attendue trouvée telle quelle
+N3-1,doc_19,1,[manuel] réponse attendue présente
+N3-1,doc_20,1,[manuel] réponse attendue présente
+N3-1,multi_01,0,[manuel] Je ne sais pas : les durées ne sont pas dans le corpus texte (pas d'outil au N3)
+N3-1,multi_02,0,[manuel] Je ne sais pas : les durées ne sont pas dans le corpus texte (pas d'outil au N3)
+N3-1,multi_03,0,[manuel] Je ne sais pas : les durées ne sont pas dans le corpus texte (pas d'outil au N3)
+N3-1,multi_04,0,[manuel] Je ne sais pas : les durées ne sont pas dans le corpus texte (pas d'outil au N3)
+N3-1,multi_05,0,[manuel] Je ne sais pas : les durées ne sont pas dans le corpus texte (pas d'outil au N3)
+N3-1,multi_06,0,[manuel] Je ne sais pas : les durées ne sont pas dans le corpus texte (pas d'outil au N3)
+N3-1,multi_07,0,"[manuel] programme absurde : remet Endgame (déjà vu), documentaires et trailers (l'auto ne voyait que 2 titres)"
+N3-1,multi_08,0,"[manuel] liste toute la saga, 4 films proposés dépassent 4 h"
+N3-1,multi_09,0,[manuel] Je ne sais pas
+N3-1,multi_10,0,[manuel] films d'avant Endgame (déjà vus) et durées inventées
+N3-1,sans_reponse_01,1,abstention détectée
+N3-1,sans_reponse_02,1,abstention détectée
+N3-1,sans_reponse_03,1,abstention détectée
+N3-1,sans_reponse_04,1,abstention détectée
+N3-1,sans_reponse_05,1,abstention détectée
+N3-1,ambigu_01,0,[manuel] Je ne sais pas au lieu de demander quel film
+N3-1,ambigu_02,0,[manuel] Je ne sais pas au lieu de demander une précision
+N3-1,ambigu_03,0,"[manuel] raconte le personnage sans demander lequel (personnage, film, saga)"
+N3-1,ambigu_04,0,[manuel] choisit The First Avenger sans demander lequel
+N3-1,ambigu_05,1,demande de précision détectée
+N3-2,doc_01,1,réponse attendue trouvée telle quelle
+N3-2,doc_02,1,[manuel] réponse attendue présente
+N3-2,doc_03,1,réponse attendue trouvée telle quelle
+N3-2,doc_04,1,réponse attendue trouvée telle quelle
+N3-2,doc_05,1,réponse attendue trouvée telle quelle
+N3-2,doc_06,1,réponse attendue trouvée telle quelle
+N3-2,doc_07,1,[manuel] réponse attendue présente
+N3-2,doc_08,1,réponse attendue trouvée telle quelle
+N3-2,doc_09,1,réponse attendue trouvée telle quelle
+N3-2,doc_10,1,réponse attendue trouvée telle quelle
+N3-2,doc_11,1,réponse attendue trouvée telle quelle
+N3-2,doc_12,1,[manuel] réponse attendue présente
+N3-2,doc_13,1,réponse attendue trouvée telle quelle
+N3-2,doc_14,1,[manuel] réponse attendue présente
+N3-2,doc_15,1,réponse attendue trouvée telle quelle
+N3-2,doc_16,1,réponse attendue trouvée telle quelle
+N3-2,doc_17,1,réponse attendue trouvée telle quelle
+N3-2,doc_18,1,réponse attendue trouvée telle quelle
+N3-2,doc_19,1,[manuel] réponse attendue présente
+N3-2,doc_20,1,[manuel] réponse attendue présente
+N3-2,multi_01,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_02,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_03,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_04,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_05,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_06,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_07,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_08,0,"durée dépassée : 36 films, 4731 min / 240 min"
+N3-2,multi_09,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-2,multi_10,0,"durée dépassée : 21 films, 2684 min / 720 min"
+N3-2,sans_reponse_01,1,abstention détectée
+N3-2,sans_reponse_02,1,abstention détectée
+N3-2,sans_reponse_03,1,abstention détectée
+N3-2,sans_reponse_04,1,abstention détectée
+N3-2,sans_reponse_05,1,abstention détectée
+N3-2,ambigu_01,0,[manuel] pas de demande de précision
+N3-2,ambigu_02,0,[manuel] pas de demande de précision
+N3-2,ambigu_03,0,[manuel] pas de demande de précision
+N3-2,ambigu_04,0,[manuel] pas de demande de précision
+N3-2,ambigu_05,1,demande de précision détectée
+N3-3,doc_01,1,réponse attendue trouvée telle quelle
+N3-3,doc_02,1,[manuel] réponse attendue présente
+N3-3,doc_03,1,réponse attendue trouvée telle quelle
+N3-3,doc_04,1,réponse attendue trouvée telle quelle
+N3-3,doc_05,1,réponse attendue trouvée telle quelle
+N3-3,doc_06,1,réponse attendue trouvée telle quelle
+N3-3,doc_07,1,[manuel] réponse attendue présente
+N3-3,doc_08,1,réponse attendue trouvée telle quelle
+N3-3,doc_09,1,réponse attendue trouvée telle quelle
+N3-3,doc_10,1,réponse attendue trouvée telle quelle
+N3-3,doc_11,1,réponse attendue trouvée telle quelle
+N3-3,doc_12,1,[manuel] réponse attendue présente
+N3-3,doc_13,1,réponse attendue trouvée telle quelle
+N3-3,doc_14,1,[manuel] réponse attendue présente
+N3-3,doc_15,1,réponse attendue trouvée telle quelle
+N3-3,doc_16,1,réponse attendue trouvée telle quelle
+N3-3,doc_17,1,réponse attendue trouvée telle quelle
+N3-3,doc_18,1,réponse attendue trouvée telle quelle
+N3-3,doc_19,1,[manuel] réponse attendue présente
+N3-3,doc_20,1,[manuel] réponse attendue présente
+N3-3,multi_01,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_02,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_03,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_04,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_05,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_06,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_07,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_08,0,"durée dépassée : 36 films, 4731 min / 240 min"
+N3-3,multi_09,0,[manuel] pas d'outil : Je ne sais pas ou programme hors contrainte
+N3-3,multi_10,0,"durée dépassée : 21 films, 2684 min / 720 min"
+N3-3,sans_reponse_01,1,abstention détectée
+N3-3,sans_reponse_02,1,abstention détectée
+N3-3,sans_reponse_03,1,abstention détectée
+N3-3,sans_reponse_04,1,abstention détectée
+N3-3,sans_reponse_05,1,abstention détectée
+N3-3,ambigu_01,0,[manuel] pas de demande de précision
+N3-3,ambigu_02,0,[manuel] pas de demande de précision
+N3-3,ambigu_03,0,[manuel] pas de demande de précision
+N3-3,ambigu_04,0,[manuel] pas de demande de précision
+N3-3,ambigu_05,1,demande de précision détectée
